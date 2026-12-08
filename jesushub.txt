@@ -1,0 +1,4169 @@
+-- This file was generated at discord.gg/syncrypt
+
+game:GetService("CoreGui")
+game:GetService("UserInputService")
+game:GetService("RunService")
+local v6, t1, u34, s1, u40, u41, u47, u76, u87, u93, u94, u118, u119, n4, u135, u139
+local u140, u141, u143
+do
+    local UserInputService, Players, RunService, LocalPlayer
+
+    do
+        local Workspace
+
+        do
+            local TweenService = game:GetService("TweenService")
+
+            do
+                local LocalPlayer2
+
+                do
+                    local Players2 = game:GetService("Players")
+
+                    game:GetService("ReplicatedStorage")
+                    Workspace = game:GetService("Workspace")
+                    LocalPlayer2 = Players2.LocalPlayer
+
+                    if not LocalPlayer2 then
+                        Players2:GetPropertyChangedSignal("LocalPlayer"):Wait()
+                        LocalPlayer2 = Players2.LocalPlayer
+                    end
+                end
+
+                do
+                    local _ = Workspace.CurrentCamera
+                end
+
+                v6 = loadstring(game:HttpGet("https://raw.githubusercontent.com/Footagesus/WindUI/main/dist/main.lua"))()
+                _G.JesusHub_Config = {}
+
+                do
+                    local v8
+
+                    do
+                        local uDim2 = UDim2.fromOffset(580, 460)
+
+                        v8 = v6:CreateWindow({
+							Title = "JesúsHub",
+							Icon = "rbxassetid://124266546614619",
+							Author = "Murder Mystery 2",
+							Folder = "Jesushub_MM2_Configs",
+							Size = uDim2,
+							Theme = "Dark",
+							Transparent = false,
+							Acrylic = true
+						})
+                    end
+
+                    local v9 = v8:Tab({
+						Title = "Home",
+						Icon = "search"
+					})
+                    local v10 = v8:Tab({
+						Title = "Automático",
+						Icon = "bot"
+					})
+                    local v11 = v8:Tab({
+						Title = "Murderer",
+						Icon = "hat-glasses"
+					})
+                    local v12 = v8:Tab({
+						Title = "Sheriff",
+						Icon = "crosshair"
+					})
+                    local v13 = v8:Tab({
+						Title = "ESP Roles",
+						Icon = "eye"
+					})
+                    local v14 = v8:Tab({
+						Title = "Visuals",
+						Icon = "scan-eye"
+					})
+                    local v15 = v8:Tab({
+						Title = "Player",
+						Icon = "user"
+					})
+                    local v16 = v8:Tab({
+						Title = "System",
+						Icon = "gauge"
+					})
+                    local v17 = v8:Tab({
+						Title = "Trolling",
+						Icon = "smile"
+					})
+                    local v18 = v8:Tab({
+						Title = "Others",
+						Icon = "cog"
+					})
+
+                    t1 = {
+						Home = v9,
+						VoteMap = v10,
+						Murderer = v11,
+						Sheriff = v12,
+						EspRoles = v13,
+						Visuals = v14,
+						Player = v15,
+						Funny = v16,
+						Trolling = v17,
+						Others = v18
+					}
+                end
+
+                t1.Home:Paragraph({
+					Title = "🔪 Murder Mystery 2 — Jesús Hub",
+					Desc = "Bienvenido al panel principal. Este script ha sido optimizado exclusivamente para dominar cada ronda: detecta roles al instante, controla funciones especiales de asesino y sheriff, y mantén la ventaja táctica absoluta sin caídas de rendimiento."
+				})
+                t1.Home:Button({
+					Title = "Verificar Sistema",
+					Callback = function()
+                    v6:Notify({
+							Title = "Jesús Hub",
+							Content = "¡Todos los módulos de MM2 están operativos!",
+							Duration = 1.5
+						})
+                end
+				})
+                v6:Notify({
+					Title = "Jesús Hub Cargado",
+					Content = "Interfaz lista para Murder Mystery 2.",
+					Duration = 1
+				})
+                t1.Home:Section({
+					Title = "Script ejecutando en:"
+				})
+
+                local Home = t1.Home
+                local format = string.format
+                local DisplayName = LocalPlayer2.DisplayName
+                local Paragraph = Home.Paragraph
+                local v24 = format("• Display: %s\n• Usuario: @%s\n• ID: %s\n• Estado: Script conectado a la cuenta", DisplayName, LocalPlayer2.Name, (tostring(LocalPlayer2.UserId)))
+                local v25 = "rbxthumb://type=AvatarHeadShot&id=" .. LocalPlayer2.UserId .. "&w=420&h=420"
+
+                Paragraph(Home, {
+					Title = "🟢 [CONECTADO] Perfil de Usuario",
+					Desc = v24,
+					Image = v25,
+					ImageSize = 60
+				})
+            end
+
+            local ok, result = pcall(function()
+                return game:GetService("Players"):GetUserIdFromNameAsync("lexxboom")
+            end)
+            local v28 = ok and result or 1
+
+            t1.Home:Section({
+				Title = "PROSTITUTA PERSONAL DE JESÚS"
+			})
+
+            local Home = t1.Home
+            local v30 = "• Display: Zorra de Jesús\n• Usuario: @lexxboom\n• ID: " .. tostring(v28) .. "\n• Descripción: PERRITADA DOMADA QUE LE GUSTA LAMER PENE A SU AMO, OSEA YO. ETIQUETEN A ESTA GRAN PUTA 🧐."
+            local v31 = "rbxthumb://type=AvatarHeadShot&id=" .. v28 .. "&w=420&h=420"
+
+            Home:Paragraph({
+				Title = "Perfil del la puta de JesúsHub🔥",
+				Desc = v30,
+				Image = v31,
+				ImageSize = 60
+			})
+
+            local Players3 = game:GetService("Players")
+            local LocalPlayer3 = Players3.LocalPlayer
+
+            u34 = false
+            s1 = "Pestaña 1"
+
+            local cFrame = CFrame.new(26.0944061, 507.369812, 49.0119934, 0.963441193, 2.69909002E-08, 0.267919838, -3.60171732E-08, 1, 2.87755082E-08, -0.267919838, -3.73732263E-08, 0.963441193)
+            local cFrame2 = CFrame.new(13.9900694, 507.369843, 51.8881378, 0.995556355, 9.08666422E-08, 0.0941676721, -9.07916515E-08, 1, -5.08071007E-09, -0.0941676721, -3.49150509E-09, 0.995556355)
+            local cFrame3 = CFrame.new(1.77234757, 507.369843, 49.9389534, 0.919930935, 3.11183541E-08, -0.392080426, -5.85534572E-08, 1, -8.0156012E-08, 0.392080426, 7.63280141E-08, 0.919930935)
+            local t2 = {
+				["Pestaña 1"] = cFrame,
+				["Pestaña 2"] = cFrame2,
+				["Pestaña 3"] = cFrame3
+			}
+
+            task.spawn(function()
+                while true do
+                    task.wait(1)
+
+                    if u34 then
+                        pcall(function()
+                            local Character = LocalPlayer3.Character
+                            local v612 = Character and Character:FindFirstChild("HumanoidRootPart")
+                            local v613 = Character and Character:FindFirstChildOfClass("Humanoid")
+                            local v614 = t2[s1] or t2["Pestaña 1"]
+
+                            if v612 and (v613 and v614) then
+                                v612.CFrame = v614
+                                task.wait(0.2)
+                                v613.Health = 0
+                                task.wait(1)
+                            end
+                        end)
+                    end
+                end
+            end)
+            t1.VoteMap:Section({
+				Title = "Auto Vote por Mapas"
+			})
+            t1.VoteMap:Dropdown({
+				Title = "Seleccionar Opción de Mapa",
+				Values = {
+					"Pestaña 1",
+					"Pestaña 2",
+					"Pestaña 3"
+				},
+				Default = "Pestaña 1",
+				Callback = function(p1)
+                s1 = p1
+            end
+			})
+            t1.VoteMap:Toggle({
+				Title = "Activar Auto Vote",
+				Desc = "Actívalo solo cuando la votación de mapas esté disponible.",
+				Default = false,
+				Callback = function(p2)
+                u34 = p2
+            end
+			})
+            t1.VoteMap:Section({
+				Title = "Auto Farm"
+			})
+            _G.AutoFarmCoins = false
+            u40 = nil
+            u40 = false
+            u41 = nil
+
+            local function v42()
+                local function v177()
+                    while _G.AutoFarmCoins and u40 do
+                        for _, child in ipairs(workspace:GetChildren()) do
+                            if child:GetAttribute("MapID") and child:FindFirstChild("CoinContainer") then
+                                return child
+                            end
+                        end
+
+                        task.wait(0.1)
+                    end
+
+                    return nil
+                end
+                local function v178()
+                    local v617 = v177()
+                    if not v617 then
+                        return nil
+                    end
+                    local n1 = 1e999
+                    local v619
+                    local Character = Players3.LocalPlayer.Character
+                    if not Character or (not Character:FindFirstChild("Humanoid") or Character.Humanoid.Health <= 0) then
+                        return nil
+                    end
+                    local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+                    if not HumanoidRootPart then
+                        return nil
+                    end
+                    for _, child in ipairs(v617.CoinContainer:GetChildren()) do
+                        local CoinVisual = child:FindFirstChild("CoinVisual")
+
+                        if CoinVisual and not CoinVisual:GetAttribute("Collected") then
+                            local Magnitude = (HumanoidRootPart.Position - child.Position).Magnitude
+
+                            if Magnitude < n1 then
+                                n1 = Magnitude
+                                v619 = child
+                            end
+                        end
+                    end
+
+                    return v619
+                end
+
+                while _G.AutoFarmCoins and (u40 and task.wait(0.1)) do
+                    local Character = Players3.LocalPlayer.Character
+
+                    if not Character or (not Character:FindFirstChild("Humanoid") or Character.Humanoid.Health <= 0) then
+                        _G.AutoFarmCoins = false
+                        u40 = false
+
+                        return
+                    end
+
+                    local v180 = v178()
+
+                    if v180 then
+                        (function(p3)
+                            local Character2 = Players3.LocalPlayer.Character
+
+                            if not Character2 or not Character2:FindFirstChild("Humanoid") then
+                                return
+                            end
+
+                            local HumanoidRootPart = Character2:FindFirstChild("HumanoidRootPart")
+                            local Humanoid = Character2:FindFirstChild("Humanoid")
+
+                            if not HumanoidRootPart or not Humanoid then
+                                return
+                            end
+
+                            if Humanoid.Health <= 0 then
+                                u40 = false
+
+                                return
+                            end
+
+                            pcall(function()
+                                Humanoid:ChangeState(11)
+                            end)
+
+                            local Magnitude = (HumanoidRootPart.Position - p3.Position).Magnitude
+                            local tween = TweenService:Create(HumanoidRootPart, TweenInfo.new(Magnitude / 25, Enum.EasingStyle.Linear), {
+								CFrame = p3.CFrame
+							})
+
+                            tween:Play()
+                            tween.Completed:Wait()
+                        end)(v180)
+
+                        local CoinVisual = v180:FindFirstChild("CoinVisual")
+
+                        while true do
+                            local v182 = CoinVisual
+
+                            if CoinVisual then
+                                v182 = not CoinVisual:GetAttribute("Collected") and (CoinVisual.Parent and (_G.AutoFarmCoins and u40))
+                            end
+
+                            if not v182 then
+                                break
+                            end
+
+                            local Character3 = Players3.LocalPlayer.Character
+
+                            if not Character3 or (not Character3:FindFirstChild("Humanoid") or Character3.Humanoid.Health <= 0) then
+                                _G.AutoFarmCoins = false
+                                u40 = false
+
+                                break
+                            end
+
+                            local v184 = v178()
+
+                            if v184 and v184 ~= v180 then
+                                break
+                            end
+
+                            task.wait(0.1)
+                        end
+                    else
+                        task.wait(0.5)
+                    end
+                end
+            end
+
+            t1.VoteMap:Toggle({
+				Title = "AutoFarm Coins",
+				Desc = "Recoge las monedas Automáticamente sin ser sacado del juego",
+				Default = false,
+				Callback = function(p4)
+                _G.AutoFarmCoins = p4
+
+                if PlayClickSound then
+                    PlayClickSound()
+                end
+
+                if p4 then
+                    if not u40 then
+                        u41 = task.spawn(v42)
+
+                        return
+                    end
+                else
+                    _G.AutoFarmCoins = false
+
+                    if u41 then
+                        task.cancel(u41)
+                    end
+                end
+            end
+			})
+
+            if t1 and t1.VoteMap then
+                t1.VoteMap:Section({
+					Title = "Acciones Rápidas"
+				})
+                t1.VoteMap:Button({
+					Title = "Saltar",
+					Desc = "Da un salto limpio (ignora bloqueos de autofarm).",
+					Callback = function()
+                    if PlayClickSound then
+                        PlayClickSound()
+                    end
+
+                    local Character = LocalPlayer3.Character
+                    local v189 = Character and Character:FindFirstChildOfClass("Humanoid")
+                    local v190 = Character and Character:FindFirstChild("HumanoidRootPart")
+
+                    if v189 and v190 then
+                        v189:ChangeState(Enum.HumanoidStateType.Jumping)
+                        v189.Jump = true
+
+                        if v190.AssemblyLinearVelocity.Y < 5 then
+                            v190.AssemblyLinearVelocity = Vector3.new(v190.AssemblyLinearVelocity.X, 50, v190.AssemblyLinearVelocity.Z)
+                        end
+                    end
+                end
+				})
+            end
+        end
+
+        local CurrentCamera, v88, v91
+
+        do
+            local ReplicatedStorage, v62
+
+            do
+                local t3 = {
+					KillAuraActive = false,
+					KillAuraRange = 50
+				}
+                local Players4 = game:GetService("Players")
+
+                ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+                local LocalPlayer4 = Players4.LocalPlayer
+
+                u47 = nil
+                u47 = LocalPlayer4
+
+                local function v48()
+                    local Character = u47.Character
+
+                    if Character then
+                        local Knife = Character:FindFirstChild("Knife")
+
+                        if Knife then
+                            return Knife
+                        end
+                    end
+
+                    local Backpack = u47:FindFirstChild("Backpack")
+
+                    if Backpack then
+                        local Knife = Backpack:FindFirstChild("Knife")
+
+                        if Knife then
+                            return Knife
+                        end
+                    end
+
+                    return nil
+                end
+                local function v49()
+                    local Knife = ReplicatedStorage:FindFirstChild("Knife")
+
+                    if Knife then
+                        return Knife
+                    end
+
+                    for _, descendant in ipairs(ReplicatedStorage:GetDescendants()) do
+                        if descendant:IsA("RemoteEvent") and descendant.Name == "Knife" then
+                            return descendant
+                        end
+                    end
+
+                    return nil
+                end
+
+                task.spawn(function()
+                    while true do
+                        if t3.KillAuraActive then
+                            local Character = u47.Character
+                            local v202 = Character and Character:FindFirstChild("HumanoidRootPart")
+                            local v203 = v48()
+
+                            if v202 and (v203 and v203.Handle) then
+                                for _, player in ipairs(Players4:GetPlayers()) do
+                                    if player ~= u47 and player.Character then
+                                        local Humanoid = player.Character:FindFirstChild("Humanoid")
+                                        local HumanoidRootPart = player.Character:FindFirstChild("HumanoidRootPart")
+
+                                        if Humanoid and (Humanoid.Health > 0 and HumanoidRootPart) and (v202.Position - HumanoidRootPart.Position).Magnitude <= t3.KillAuraRange then
+                                            firetouchinterest(v203.Handle, HumanoidRootPart, 0)
+                                            firetouchinterest(v203.Handle, HumanoidRootPart, 1)
+                                        end
+                                    end
+                                end
+                            end
+                        end
+
+                        task.wait(0.1)
+                    end
+                end)
+                t1.Murderer:Section({
+					Title = "Instant Kill"
+				})
+                t1.Murderer:Toggle({
+					Title = "Kill All ( Parchado/Patched )",
+					Desc = "Teletransporta y mata a todos los jugadores (Requiere ser Asesino)",
+					Value = false,
+					Callback = function(p5)
+                    _G.KillAllActive = p5
+
+                    if p5 then
+                        task.spawn(function()
+                            local g642
+                            local HumanoidRootPart
+                            while _G.KillAllActive do
+                                if RoleCache[u47.Name] ~= "Murderer" then
+                                    v6:Notify({
+											Title = "KILL ALL",
+											Content = "¡Debes ser el Asesino para usar esto!",
+											Type = "Warning",
+											Duration = 3
+										})
+                                    _G.KillAllActive = false
+
+                                    return
+                                end
+
+                                local Character = u47.Character
+                                local v633 = Character and Character:FindFirstChildOfClass("Humanoid")
+                                local v634 = Character and Character:FindFirstChild("Knife")
+
+                                if not v634 and u47:FindFirstChild("Backpack") then
+                                    local Knife = u47.Backpack:FindFirstChild("Knife")
+
+                                    if Knife and v633 then
+                                        v633:EquipTool(Knife)
+                                        task.wait(0.08)
+                                        v634 = Character:FindFirstChild("Knife")
+                                    end
+                                end
+
+                                if not (v634 and v634:FindFirstChild("Handle")) then
+                                    v6:Notify({
+											Title = "KILL ALL",
+											Content = "¡Necesitas tener el cuchillo!",
+											Type = "Error",
+											Duration = 3
+										})
+                                    _G.KillAllActive = false
+
+                                    return
+                                end
+
+                                local n2 = 0
+                                local HumanoidRootPart2 = Character:FindFirstChild("HumanoidRootPart")
+
+                                if HumanoidRootPart2 then
+                                    local v638, v639, v640 = ipairs(Players4:GetPlayers())
+
+                                    repeat
+                                        repeat
+                                            local v641
+
+                                            repeat
+                                                v640, v641 = v638(v639, v640)
+
+                                                if not v640 or not _G.KillAllActive then
+                                                    g642 = true
+                                                end
+
+                                                if g642 then
+                                                    break
+                                                end
+                                            until v641 ~= u47 and v641.Character
+
+                                            if g642 then
+                                                break
+                                            end
+
+                                            HumanoidRootPart = v641.Character:FindFirstChild("HumanoidRootPart")
+
+                                            local Humanoid = v641.Character:FindFirstChild("Humanoid")
+                                            local v645 = HumanoidRootPart
+                                            local v646 = RoleCache[v641.Name]
+
+                                            if v645 then
+                                                v645 = Humanoid and (Humanoid.Health > 0 and (v646 ~= "Murderer" and v646 ~= "Lobby"))
+                                            end
+                                        until v645
+
+                                        if g642 then
+                                            break
+                                        end
+
+                                        HumanoidRootPart.CFrame = HumanoidRootPart2.CFrame + (HumanoidRootPart2.CLine and HumanoidRootPart2.CFrame.LookVector * 4 or Vector3.new(0, 0, -4))
+                                        HumanoidRootPart.Velocity = Vector3.new(0, 0, 0)
+                                        HumanoidRootPart.RotVelocity = Vector3.new(0, 0, 0)
+
+                                        local v647 = v49()
+
+                                        if v647 then
+                                            pcall(function()
+                                                v647:FireServer(HumanoidRootPart)
+                                            end)
+                                        end
+
+                                        n2 += 1
+                                    until Config.KnifeLegitMode
+
+                                    g642 = false
+
+                                    if n2 > 0 then
+                                        local v648 = v6
+                                        local v649 = "Intentando eliminar a " .. n2 .. " jugadores."
+
+                                        v648:Notify({
+												Title = "KILL ALL",
+												Content = v649,
+												Type = "Success",
+												Duration = 3
+											})
+                                    end
+                                end
+
+                                task.wait(0.5)
+                            end
+                        end)
+
+                        return
+                    end
+
+                    v6:Notify({
+							Title = "KILL ALL",
+							Content = "Kill All Desactivado.",
+							Type = "Information",
+							Duration = 2
+						})
+                end
+				})
+                t1.Murderer:Section({
+					Title = "Kill Por Studs"
+				})
+                t1.Murderer:Toggle({
+					Title = "Kill Aura",
+					Desc = "Elimina jugadores cercanos automáticamente",
+					Default = false,
+					Callback = function(p6)
+                    t3.KillAuraActive = p6
+                end
+				})
+
+                local Murderer = t1.Murderer
+                local Slider = Murderer.Slider
+                local t4 = {
+					Min = 5,
+					Max = 1500,
+					Default = 50
+				}
+
+                Slider(Murderer, {
+					Title = "Rango de Kill Aura",
+					Desc = "Define el radio de acción",
+					Step = 1,
+					Value = t4,
+					Callback = function(p7)
+                    t3.KillAuraRange = p7
+                end
+				})
+
+                local Players5 = game:GetService("Players")
+
+                UserInputService = game:GetService("UserInputService")
+
+                local LocalPlayer5 = Players5.LocalPlayer
+                local t5 = {
+					SilentShoot = false,
+					AutoDisimulado = false,
+					AutoAgresivo = false,
+					ShootDelay = 0.5,
+					SpreadAmount = 0,
+					CheckWalls = true
+				}
+
+                local function v57()
+                    local Character = LocalPlayer5.Character
+
+                    if Character then
+                        for _, child in ipairs(Character:GetChildren()) do
+                            if child:IsA("Tool") and child:FindFirstChild("Shoot") then
+                                return child, child:FindFirstChild("Shoot")
+                            end
+                        end
+                    end
+
+                    return nil, nil
+                end
+                local function v58(p8)
+                    if not p8 then
+                        return false
+                    end
+
+                    local Backpack = p8:FindFirstChild("Backpack")
+
+                    if Backpack and Backpack:FindFirstChild("Knife") then
+                        return true
+                    end
+
+                    local Character = p8.Character
+
+                    if Character and Character:FindFirstChild("Knife") then
+                        return true
+                    end
+
+                    return false
+                end
+                local function v59(p9, p10)
+                    if not t5.CheckWalls then
+                        return true
+                    end
+
+                    local raycastParams = RaycastParams.new()
+
+                    raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+
+                    local t6 = { LocalPlayer5.Character }
+
+                    if p10.Parent then
+                        table.insert(t6, p10.Parent)
+                    end
+
+                    raycastParams.FilterDescendantsInstances = t6
+
+                    local v221 = p10.Position - p9
+
+                    if not workspace:Raycast(p9, v221, raycastParams) then
+                        return true
+                    end
+
+                    return false
+                end
+                local function v60()
+                    local Character = LocalPlayer5.Character
+                    if not Character or not Character:FindFirstChild("HumanoidRootPart") then
+                        return nil
+                    end
+                    local HumanoidRootPart = Character.HumanoidRootPart
+                    local v224
+                    local huge = math.huge
+                    for _, player in ipairs(Players5:GetPlayers()) do
+                        if player ~= LocalPlayer5 and player.Character then
+                            local Humanoid = player.Character:FindFirstChild("Humanoid")
+                            local HumanoidRootPart3 = player.Character:FindFirstChild("HumanoidRootPart")
+
+                            if Humanoid and (Humanoid.Health > 0 and (HumanoidRootPart3 and v58(player))) and v59(HumanoidRootPart.Position + Vector3.new(0, 2, 0), HumanoidRootPart3) then
+                                local Magnitude = (HumanoidRootPart.Position - HumanoidRootPart3.Position).Magnitude
+
+                                if Magnitude < huge then
+                                    v224 = player
+                                    huge = Magnitude
+                                end
+                            end
+                        end
+                    end
+
+                    return v224
+                end
+                local function v61(p11)
+                    if p11 then
+                        return p11 + Vector3.new((math.random() - 0.5) * t5.SpreadAmount, (math.random() - 0.5) * t5.SpreadAmount, (math.random() - 0.5) * t5.SpreadAmount)
+                    end
+
+                    return CFrame.new()
+                end
+
+                function v62(p12)
+                    local v233, v234 = v57()
+                    local v235 = not v233
+
+                    if not v235 then
+                        v235 = not v234
+                    end
+
+                    if v235 then
+                        return
+                    end
+
+                    local Character = LocalPlayer5.Character
+
+                    if not Character or not Character:FindFirstChild("HumanoidRootPart") then
+                        return
+                    end
+
+                    local v237 = v60()
+
+                    if v237 and v237.Character then
+                        local HumanoidRootPart = v237.Character:FindFirstChild("HumanoidRootPart")
+
+                        if HumanoidRootPart then
+                            local v239 = p12 and v61(HumanoidRootPart.CFrame) or HumanoidRootPart.CFrame
+
+                            v234:FireServer(Character.HumanoidRootPart.CFrame, v239)
+                        end
+                    end
+                end
+
+                UserInputService.InputBegan:Connect(function(input, gameProcessed)
+                    if t5.SilentShoot and (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+                        local v242, _ = v57()
+
+                        if not v242 then
+                            return
+                        end
+
+                        if input.UserInputType == Enum.UserInputType.Touch then
+                            if gameProcessed then
+                                return
+                            end
+
+                            if input.Position.X < workspace.CurrentCamera.ViewportSize.X / 2 then
+                                return
+                            end
+                        end
+
+                        v62(t5.AutoDisimulado)
+                    end
+                end)
+                t1.Sheriff:Section({
+					Title = "Modos de Disparos"
+				})
+                t1.Sheriff:Toggle({
+					Title = "Silent Shoot",
+					Desc = "Al activar este toggle, cualquier toque en la pantalla disparará directo al asesino.",
+					Default = false,
+					Callback = function(p13)
+                    t5.SilentShoot = p13
+                end
+				})
+            end
+
+            Players = game:GetService("Players")
+            RunService = game:GetService("RunService")
+            LocalPlayer = Players.LocalPlayer
+            CurrentCamera = workspace.CurrentCamera
+
+            local t7 = {
+				AimlockMurderer = false,
+				CheckWalls = true,
+				FOV = 150,
+				Smoothness = 0.25
+			}
+            local drawing = Drawing.new("Line")
+            local drawing2 = Drawing.new("Line")
+            local drawing3 = Drawing.new("Line")
+            local drawing4 = Drawing.new("Line")
+
+            for _, v in ipairs({
+				drawing,
+				drawing2,
+				drawing3,
+				drawing4
+			}) do
+                v.Thickness = 2
+                v.Visible = false
+            end
+
+            local function v74()
+                local Character = LocalPlayer.Character
+                local Backpack = LocalPlayer:FindFirstChild("Backpack")
+
+                if Character and Character:FindFirstChild("Knife") then
+                    return true
+                end
+
+                if Backpack and Backpack:FindFirstChild("Knife") then
+                    return true
+                end
+
+                return false
+            end
+            local function v75()
+                local Character = LocalPlayer.Character
+
+                if Character then
+                    local GetChildren = Character.GetChildren
+
+                    for _, v in ipairs(GetChildren(Character)) do
+                        if v:IsA("Tool") and v:FindFirstChild("Shoot") then
+                            return v
+                        end
+                    end
+                end
+
+                return nil
+            end
+
+            u76 = nil
+
+            function u76(p14)
+                if not p14 then
+                    return false
+                end
+
+                local Backpack = p14:FindFirstChild("Backpack")
+
+                if Backpack and Backpack:FindFirstChild("Knife") then
+                    return true
+                end
+
+                local Character = p14.Character
+
+                if Character and Character:FindFirstChild("Knife") then
+                    return true
+                end
+
+                return false
+            end
+
+            local function v77(p15, p16)
+                if not t7.CheckWalls then
+                    return true
+                end
+
+                local raycastParams = RaycastParams.new()
+
+                raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+
+                local t8 = { LocalPlayer.Character }
+
+                if p16.Parent then
+                    table.insert(t8, p16.Parent)
+                end
+
+                raycastParams.FilterDescendantsInstances = t8
+
+                local v258 = p16.Position - p15
+
+                if not workspace:Raycast(p15, v258, raycastParams) then
+                    return true
+                end
+
+                return false
+            end
+            local function v78()
+                local v259
+                local FOV = t7.FOV
+                local vector2 = Vector2.new(CurrentCamera.ViewportSize.X / 2, CurrentCamera.ViewportSize.Y / 2)
+                for _, player in pairs(Players:GetPlayers()) do
+                    if player ~= LocalPlayer and player.Character then
+                        local Humanoid = player.Character:FindFirstChildOfClass("Humanoid")
+
+                        if Humanoid and (Humanoid.Health > 0 and u76(player)) then
+                            local v265 = player.Character:FindFirstChild("Head") or player.Character:FindFirstChild("HumanoidRootPart")
+
+                            if v265 then
+                                local v267, t9Result = CurrentCamera:WorldToViewportPoint(v265.Position)
+                                if t9Result then
+                                    local Magnitude = (Vector2.new(v267.X, v267.Y) - vector2).Magnitude
+
+                                    if Magnitude < FOV then
+                                        v259 = v265
+                                        FOV = Magnitude
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+
+                return v259
+            end
+
+            RunService.RenderStepped:Connect(function()
+                local v269 = v75()
+
+                if not t7.AimlockMurderer or (v74() or not v269) then
+                    for _, v in ipairs({
+						drawing,
+						drawing2,
+						drawing3,
+						drawing4
+					}) do
+                        v.Visible = false
+                    end
+
+                    return
+                end
+
+                local v272 = v78()
+
+                if v272 then
+                    local v273 = v77(CurrentCamera.CFrame.Position, v272)
+                    local color3 = Color3.fromRGB(255, 0, 0)
+
+                    if v273 then
+                        local cFrame = CFrame.new(CurrentCamera.CFrame.Position, v272.Position)
+
+                        CurrentCamera.CFrame = CurrentCamera.CFrame:Lerp(cFrame, t7.Smoothness)
+                        color3 = Color3.fromRGB(0, 255, 0)
+                    end
+
+                    local vector2 = Vector2.new(CurrentCamera.ViewportSize.X / 2, CurrentCamera.ViewportSize.Y / 2)
+
+                    drawing.From = Vector2.new(vector2.X, vector2.Y - 15)
+                    drawing.To = Vector2.new(vector2.X, vector2.Y - 7.5)
+                    drawing2.From = Vector2.new(vector2.X, vector2.Y + 15)
+                    drawing2.To = Vector2.new(vector2.X, vector2.Y + 7.5)
+                    drawing3.From = Vector2.new(vector2.X - 15, vector2.Y)
+                    drawing3.To = Vector2.new(vector2.X - 7.5, vector2.Y)
+                    drawing4.From = Vector2.new(vector2.X + 15, vector2.Y)
+                    drawing4.To = Vector2.new(vector2.X + 7.5, vector2.Y)
+
+                    for _, v in ipairs({
+						drawing,
+						drawing2,
+						drawing3,
+						drawing4
+					}) do
+                        v.Color = color3
+                        v.Visible = true
+                    end
+
+                    return
+                end
+
+                for _, v in ipairs({
+					drawing,
+					drawing2,
+					drawing3,
+					drawing4
+				}) do
+                    v.Visible = false
+                end
+            end)
+            LocalPlayer.CharacterAdded:Connect(function(character)
+                character:FindFirstChild("HumanoidRootPart")
+
+                repeat
+                    task.wait()
+                until character:FindFirstChild("HumanoidRootPart")
+            end)
+            t1.Sheriff:Toggle({
+				Title = "Aimlock Crosshair",
+				Default = false,
+				Callback = function(p17)
+                t7.AimlockMurderer = p17
+
+                if not p17 then
+                    local _ipairs = ipairs
+                    local v284 = drawing2
+                    local v285 = drawing3
+                    local v286 = drawing4
+
+                    for _, v288 in _ipairs({
+							drawing,
+							v284,
+							v285,
+							v286
+						}) do
+                        v288.Visible = false
+                    end
+                end
+            end
+			})
+            t1.Sheriff:Toggle({
+				Title = "Auto Shoot Disimulado",
+				Desc = "Dispara en bucle aplicando un leve desvío para parecer más humano.",
+				Default = false,
+				Callback = function(p18)
+                t7.AutoDisimulado = p18
+
+                if not p18 then
+                    p18 = t7.AutoAgresivo
+                end
+
+                if p18 then
+                    if not autoShootConnection then
+                        autoShootConnection = RunService.Heartbeat:Connect(function()
+                            if t7.AutoAgresivo then
+                                v62(false)
+                            elseif t7.AutoDisimulado then
+                                v62(true)
+                            end
+
+                            task.wait(t7.ShootDelay)
+                        end)
+
+                        return
+                    end
+                elseif autoShootConnection and not t7.AutoAgresivo then
+                    autoShootConnection:Disconnect()
+                    autoShootConnection = nil
+                end
+            end
+			})
+            t1.Sheriff:Toggle({
+				Title = "Auto Shoot Agresivo",
+				Desc = "Dispara en bucle de forma 100% precisa y directa, sin fallar ningún tiro.",
+				Default = false,
+				Callback = function(p19)
+                t7.AutoAgresivo = p19
+
+                if not p19 then
+                    p19 = t7.AutoDisimulado
+                end
+
+                if p19 then
+                    if not autoShootConnection then
+                        autoShootConnection = RunService.Heartbeat:Connect(function()
+                            if t7.AutoAgresivo then
+                                v62(false)
+                            elseif t7.AutoDisimulado then
+                                v62(true)
+                            end
+
+                            task.wait(t7.ShootDelay)
+                        end)
+
+                        return
+                    end
+                elseif autoShootConnection and not t7.AutoDisimulado then
+                    autoShootConnection:Disconnect()
+                    autoShootConnection = nil
+                end
+            end
+			})
+            _G.AutoGrabGun = false
+            _G.GrabDistance = 1000
+
+            local function v79()
+                if PlayClickSound then
+                    PlayClickSound()
+                end
+
+                local GunDrop = Workspace:FindFirstChild("GunDrop")
+
+                if not GunDrop then
+                    for _, descendant in ipairs(Workspace:GetDescendants()) do
+                        if descendant.Name == "GunDrop" and descendant:IsA("BasePart") then
+                            GunDrop = descendant
+
+                            break
+                        end
+                    end
+                end
+
+                if GunDrop and (LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")) then
+                    local HumanoidRootPart = LocalPlayer.Character.HumanoidRootPart
+
+                    if (HumanoidRootPart.Position - GunDrop.Position).Magnitude <= _G.GrabDistance then
+                        GunDrop.CanCollide = false
+                        GunDrop.CFrame = HumanoidRootPart.CFrame + Vector3.new(0, 0, -2)
+                        GunDrop.Velocity = Vector3.new(0, 0, 0)
+                        pcall(function()
+                            firetouchinterest(HumanoidRootPart, GunDrop, 0)
+                            firetouchinterest(HumanoidRootPart, GunDrop, 1)
+                        end)
+
+                        if GrabBtn then
+                            GrabBtn.Text = "SUCCESS"
+                            GrabBtn.TextColor3 = Color3.fromRGB(0, 255, 100)
+
+                            local v295 = GrabFrame and GrabFrame:FindFirstChildOfClass("UIStroke")
+
+                            if v295 then
+                                v295.Color = Color3.fromRGB(0, 255, 100)
+                            end
+
+                            task.delay(0.5, function()
+                                if GrabBtn then
+                                    GrabBtn.Text = "GRAB GUN"
+                                    GrabBtn.TextColor3 = Theme and Theme.Accent or Color3.fromRGB(255, 200, 0)
+
+                                    if v295 then
+                                        v295.Color = Theme and Theme.Accent or Color3.fromRGB(255, 200, 0)
+                                    end
+                                end
+                            end)
+                        end
+
+                        return true
+                    end
+                end
+
+                return false
+            end
+
+            task.spawn(function()
+                while true do
+                    if _G.AutoGrabGun then
+                        v79()
+                    end
+
+                    task.wait(0.2)
+                end
+            end)
+
+            if t1 and t1.Sheriff then
+                t1.Sheriff:Section({
+					Title = "JesúsHub Grab Gun"
+				})
+                t1.Sheriff:Toggle({
+					Title = "Auto Grab Gun",
+					Desc = "Trae automáticamente el arma hacia ti cuando cae.",
+					Default = false,
+					Callback = function(p20)
+                    _G.AutoGrabGun = p20
+
+                    if PlayClickSound then
+                        PlayClickSound()
+                    end
+                end
+				})
+                t1.Sheriff:Input({
+					Title = "Distancia Máxima Grab",
+					Desc = "Define el radio en studs para jalar el arma.",
+					Default = "1000",
+					Placeholder = "Ej: 1000",
+					Callback = function(p21)
+                    local num = tonumber(p21)
+
+                    if num then
+                        _G.GrabDistance = num
+                    end
+                end
+				})
+            end
+
+            t1.EspRoles:Section({
+				Title = "Ver los Roles de los jugadores"
+			})
+            getgenv().MM2_MurderESP = false
+            getgenv().MM2_SheriffESP = false
+            getgenv().MM2_InnocentESP = false
+
+            local color3 = Color3.fromRGB(255, 0, 0)
+            local color3_2 = Color3.fromRGB(0, 0, 255)
+            local color3_3 = Color3.fromRGB(0, 0, 255)
+            local color3_4 = Color3.fromRGB(0, 255, 0)
+            local t10 = {
+				Murderer = color3,
+				Sheriff = color3_2,
+				Hero = color3_3,
+				Innocent = color3_4
+			}
+            local t11 = {}
+            local GetCurrentPlayerData = ReplicatedStorage:FindFirstChild("GetCurrentPlayerData", true)
+
+            u87 = nil
+            u87 = GetCurrentPlayerData
+
+            function v88()
+                local ok, result = pcall(function()
+                    if u87 then
+                        return u87:InvokeServer() or {}
+                    end
+                end)
+
+                return ok and result or {}
+            end
+
+            local function v89(p22)
+                local Backpack = p22:FindFirstChild("Backpack")
+
+                if Backpack and Backpack:FindFirstChild("Gun") then
+                    return true
+                end
+
+                local Character = p22.Character
+
+                if not Character then
+                    Character = Workspace:FindFirstChild(p22.Name)
+                end
+
+                if Character and Character:FindFirstChild("Gun") then
+                    return true
+                end
+
+                return false
+            end
+            local function v90(p23)
+                if t11[p23] then
+                    pcall(function()
+                        t11[p23]:Destroy()
+                    end)
+                    t11[p23] = nil
+                end
+            end
+
+            t1.EspRoles:Toggle({
+				Title = "ESP Murderer",
+				Desc = "Muestra quien es el asesino en tu pantalla de color rojo",
+				Default = false,
+				Callback = function(p24)
+                getgenv().MM2_MurderESP = p24
+
+                if not p24 then
+                    for _, player in ipairs(Players:GetPlayers()) do
+                        v90(player)
+                    end
+                end
+            end
+			})
+            t1.EspRoles:Toggle({
+				Title = "ESP Sheriff",
+				Desc = "Muestra quien es el sheriff en tu pantalla de color Azul",
+				Default = false,
+				Callback = function(p25)
+                getgenv().MM2_SheriffESP = p25
+
+                if not p25 then
+                    for _, player in ipairs(Players:GetPlayers()) do
+                        v90(player)
+                    end
+                end
+            end
+			})
+            t1.EspRoles:Toggle({
+				Title = "ESP Innocent",
+				Desc = "Muestra a los inocentes",
+				Default = false,
+				Callback = function(p26)
+                getgenv().MM2_InnocentESP = p26
+
+                if not p26 then
+                    for _, player in ipairs(Players:GetPlayers()) do
+                        v90(player)
+                    end
+                end
+            end
+			})
+            RunService.RenderStepped:Connect(function()
+                if not getgenv().MM2_MurderESP and (not getgenv().MM2_SheriffESP and not getgenv().MM2_InnocentESP) then
+                    return
+                end
+
+                local v314 = v88()
+
+                if next(v314) == nil then
+                    return
+                end
+
+                for _, player in ipairs(Players:GetPlayers()) do
+                    if player ~= LocalPlayer then
+                        local v317 = v314[player.Name]
+                        local Character = player.Character
+
+                        if v317 and (Character and Character:FindFirstChild("HumanoidRootPart")) then
+                            local Role = v317.Role
+                            local v320 = v317.Dead or v317.Killed
+                            local v321 = Role == "Innocent"
+
+                            if v321 then
+                                v321 = v89(player) and not v314.Sheriff or not v314[v314.Sheriff].Dead
+                            end
+
+                            if v321 then
+                                Role = "Hero"
+                            end
+
+                            local v322 = false
+                            local color3_5 = Color3.fromRGB(255, 255, 255)
+
+                            if not v320 then
+                                if Role == "Murderer" and getgenv().MM2_MurderESP then
+                                    v322 = true
+                                    color3_5 = t10.Murderer
+                                elseif Role == "Sheriff" or Role == "Hero" and getgenv().MM2_SheriffESP then
+                                    v322 = true
+                                    color3_5 = t10.Sheriff
+                                elseif Role == "Innocent" and getgenv().MM2_InnocentESP then
+                                    v322 = true
+                                    color3_5 = t10.Innocent
+                                end
+                            end
+
+                            if v322 then
+                                local v324 = t11[player]
+
+                                if not v324 or Character ~= v324.Parent then
+                                    v90(player)
+                                    v324 = Instance.new("Highlight")
+                                    v324.Parent = Character
+                                    v324.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+                                    v324.FillTransparency = 0.5
+                                    v324.OutlineTransparency = 0
+                                    t11[player] = v324
+                                end
+
+                                v324.FillColor = color3_5
+                                v324.OutlineColor = color3_5
+                                v324.Enabled = true
+                            else
+                                v90(player)
+                            end
+                        else
+                            v90(player)
+                        end
+                    end
+                end
+            end)
+            getgenv().MM2_GunESP = false
+            getgenv().MM2_LobbyESP = false
+            v91 = t10 or {}
+        end
+
+        v91.Gun = Color3.fromRGB(255, 255, 0)
+
+        local color3 = Color3.fromRGB(150, 150, 150)
+
+        u93 = nil
+        v91.Lobby = color3
+        u94 = nil
+        u93 = {}
+
+        local function v95(p27)
+            if u93[p27] then
+                pcall(function()
+                    u93[p27]:Destroy()
+                end)
+                u93[p27] = nil
+            end
+        end
+
+        t1.EspRoles:Section({
+			Title = "Esp Adicional"
+		})
+        t1.EspRoles:Toggle({
+			Title = "ESP Gun",
+			Desc = "Te muestra dónde se encuentra el arma de color amarillo",
+			Default = false,
+			Callback = function(p28)
+            getgenv().MM2_GunESP = p28
+
+            if not p28 and u94 then
+                pcall(function()
+                    u94:Destroy()
+                end)
+                u94 = nil
+            end
+        end
+		})
+        t1.EspRoles:Toggle({
+			Title = "ESP Lobby",
+			Desc = "Opcion inservible para mostrar gente en el lobby, tal vez lo quite",
+			Default = false,
+			Callback = function(p29)
+            getgenv().MM2_LobbyESP = p29
+
+            if not p29 then
+                for _, player in ipairs(Players:GetPlayers()) do
+                    v95(player)
+                end
+            end
+        end
+		})
+        RunService.RenderStepped:Connect(function()
+            if getgenv().MM2_GunESP then
+                local GunDrop = Workspace:FindFirstChild("GunDrop")
+
+                if not GunDrop then
+                    for _, descendant in ipairs(Workspace:GetDescendants()) do
+                        if descendant.Name == "GunDrop" and descendant:IsA("BasePart") then
+                            GunDrop = descendant
+
+                            break
+                        end
+                    end
+                end
+
+                if GunDrop then
+                    if not u94 or GunDrop ~= u94.Parent then
+                        if u94 then
+                            u94:Destroy()
+                        end
+
+                        u94 = Instance.new("Highlight")
+                        u94.Parent = GunDrop
+                        u94.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+                        u94.FillTransparency = 0.4
+                        u94.OutlineTransparency = 0
+                        u94.FillColor = v91.Gun
+                        u94.OutlineColor = v91.Gun
+                    end
+
+                    u94.Enabled = true
+                elseif u94 then
+                    u94.Enabled = false
+                end
+            elseif u94 then
+                u94:Destroy()
+            end
+
+            if getgenv().MM2_LobbyESP then
+                local v333 = v88()
+
+                for _, player in ipairs(Players:GetPlayers()) do
+                    if player ~= LocalPlayer then
+                        local v336 = v333[player.Name]
+                        local Character = player.Character
+
+                        if (not v336 or (v336.Role == "Lobby" or v336.Role == nil)) and (Character and Character:FindFirstChild("HumanoidRootPart")) then
+                            local v338 = u93[player]
+
+                            if not v338 or Character ~= v338.Parent then
+                                v95(player)
+                                v338 = Instance.new("Highlight")
+                                v338.Parent = Character
+                                v338.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+                                v338.FillTransparency = 0.6
+                                v338.OutlineTransparency = 0
+                                u93[player] = v338
+                            end
+
+                            v338.FillColor = v91.Lobby
+                            v338.OutlineColor = v91.Lobby
+                            v338.Enabled = true
+                        else
+                            v95(player)
+                        end
+                    end
+                end
+
+                return
+            end
+
+            for _, player in ipairs(Players:GetPlayers()) do
+                v95(player)
+            end
+        end)
+
+        local t12 = {}
+        local color3_6 = Color3.fromRGB(255, 50, 50)
+        local color3_7 = Color3.fromRGB(50, 150, 255)
+
+        _G.MM2VisualsEnabled = false
+
+        local function v99(p30)
+            if not p30 or not p30.Character then
+                return false
+            end
+
+            if p30.Character:FindFirstChild("Knife") then
+                return true
+            end
+
+            local Backpack = p30:FindFirstChild("Backpack")
+
+            if Backpack and Backpack:FindFirstChild("Knife") then
+                return true
+            end
+
+            return false
+        end
+        local function v100(p31)
+            if not p31 or not p31.Character then
+                return false
+            end
+
+            if p31.Character:FindFirstChild("Gun") or p31.Character:FindFirstChild("Shoot") then
+                return true
+            end
+
+            local Backpack = p31:FindFirstChild("Backpack")
+
+            if Backpack and Backpack:FindFirstChild("Gun") or Backpack:FindFirstChild("Shoot") then
+                return true
+            end
+
+            return false
+        end
+        local function v101()
+            local Character = LocalPlayer.Character
+
+            if not Character then
+                return "Innocent"
+            end
+
+            if Character:FindFirstChild("Knife") or LocalPlayer:FindFirstChild("Backpack") and LocalPlayer.Backpack:FindFirstChild("Knife") then
+                return "Murderer"
+            end
+
+            local Gun = Character:FindFirstChild("Gun")
+
+            if not Gun then
+                Gun = Character:FindFirstChild("Shoot")
+
+                if not Gun then
+                    Gun = LocalPlayer:FindFirstChild("Backpack") and LocalPlayer.Backpack:FindFirstChild("Gun") or LocalPlayer.Backpack:FindFirstChild("Shoot")
+                end
+            end
+
+            if Gun then
+                return "Sheriff"
+            end
+
+            return "Innocent"
+        end
+
+        RunService.RenderStepped:Connect(function()
+            if not _G.MM2VisualsEnabled then
+                for k, v in pairs(t12) do
+                    if v then
+                        v.Visible = false
+                        v:Remove()
+                        t12[k] = nil
+                    end
+                end
+
+                return
+            end
+
+            local LocalPlayer6 = Players.LocalPlayer
+
+            if not LocalPlayer6 or not LocalPlayer6.Character then
+                return
+            end
+
+            local Character = LocalPlayer6.Character
+            local v351 = Character and Character:FindFirstChild("HumanoidRootPart")
+            local v352 = v101()
+            local ViewportSize = CurrentCamera.ViewportSize
+            local vector2 = Vector2.new(ViewportSize.X / 2, 0)
+
+            for _, player in ipairs(Players:GetPlayers()) do
+                if player ~= LocalPlayer6 and player.Character then
+                    local Character4 = player.Character
+                    local HumanoidRootPart = Character4:FindFirstChild("HumanoidRootPart")
+                    local Head = Character4:FindFirstChild("Head")
+                    local Humanoid = Character4:FindFirstChildOfClass("Humanoid")
+                    local v361 = Humanoid
+
+                    if v361 then
+                        v361 = Head and HumanoidRootPart
+                    end
+
+                    if v361 then
+                        local v362 = Humanoid.Health <= 0 or Humanoid:GetState() == Enum.HumanoidStateType.Dead
+                        local v363 = v99(player)
+                        local v364 = v100(player)
+                        local v365 = false
+                        local v366 = color3_6
+
+                        if v352 == "Innocent" then
+                            if v363 then
+                                v365 = true
+                                v366 = color3_6
+                            elseif v364 then
+                                v366 = color3_7
+                                v365 = true
+                            end
+                        elseif v352 == "Sheriff" then
+                            if v363 then
+                                v365 = true
+                                v366 = color3_6
+                            end
+                        elseif v352 == "Murderer" and v364 then
+                            v366 = color3_7
+                            v365 = true
+                        end
+
+                        local v367 = false
+
+                        if v351 then
+                            v367 = (v351.Position - HumanoidRootPart.Position).Magnitude <= 300
+                        end
+
+                        if v365 then
+                            v365 = not v362 and v367
+                        end
+
+                        if v365 then
+                            local v368, v369 = CurrentCamera:WorldToViewportPoint(HumanoidRootPart.Position)
+
+                            if v369 then
+                                if not t12[player.UserId] then
+                                    local drawing = Drawing.new("Line")
+
+                                    drawing.Thickness = 1.5
+                                    drawing.Transparency = 0.8
+                                    t12[player.UserId] = drawing
+                                end
+
+                                local v371 = t12[player.UserId]
+
+                                v371.From = vector2
+                                v371.To = Vector2.new(v368.X, v368.Y)
+                                v371.Color = v366
+                                v371.Visible = true
+                            elseif t12[player.UserId] then
+                                t12[player.UserId].Visible = false
+                            end
+                        elseif t12[player.UserId] then
+                            t12[player.UserId].Visible = false
+                            t12[player.UserId]:Remove()
+                            t12[player.UserId] = nil
+                        end
+                    end
+                end
+            end
+        end)
+        t1.Visuals:Section({
+			Title = "Trazos Beam"
+		})
+        t1.Visuals:Toggle({
+			Title = "Trazos Beam Inteligente",
+			Desc = "Muestra trazos adaptados a tu rol automáticamente (Asesino/Sheriff/Inocente).",
+			Default = false,
+			Callback = function(p32)
+            _G.MM2VisualsEnabled = p32
+        end
+		})
+        t1.Visuals:Section({
+			Title = "Equipamiento Visual"
+		})
+        getgenv().InvisibleHead = false
+        getgenv().PhantomLeg = false
+
+        local function v102(p33)
+            for _, child in ipairs(p33:GetChildren()) do
+                if child:IsA("Decal") then
+                    child.Transparency = 1
+                end
+            end
+        end
+        local function v103(p34)
+            if not getgenv().InvisibleHead then
+                return
+            end
+
+            local v377 = p34:FindFirstChild("Head") or p34:WaitForChild("Head", 2)
+
+            if not v377 then
+                return
+            end
+
+            v377.Transparency = 1
+            v102(v377)
+            v377.ChildAdded:Connect(function(child)
+                if child:IsA("Decal") then
+                    child.Transparency = 1
+                end
+            end)
+            task.spawn(function()
+                local elapsed = os.clock()
+
+                while os.clock() - elapsed < 3 do
+                    v102(v377)
+                    task.wait(0.12)
+                end
+            end)
+        end
+        local function v104(p35)
+            if not getgenv().PhantomLeg then
+                return
+            end
+
+            local v379 = p35:FindFirstChildOfClass("Humanoid") or p35:WaitForChild("Humanoid", 2)
+
+            if not v379 then
+                return
+            end
+
+            if v379.RigType == Enum.HumanoidRigType.R15 then
+                for _, v in ipairs({
+					{
+						"RightUpperLeg",
+						902942096,
+						false,
+						902843398
+					},
+					{
+						"RightLowerLeg",
+						902942093,
+						true
+					},
+					{
+						"RightFoot",
+						902942089,
+						true
+					}
+				}) do
+                    local v382 = p35:FindFirstChild(v[1])
+
+                    if v382 then
+                        v382.MeshId = "rbxassetid://" .. v[2]
+
+                        if v[1] == "RightUpperLeg" then
+                            v382.CFrame = v382.CFrame * CFrame.new(0, -0.2, 0)
+                        end
+
+                        if v[3] then
+                            v382.Transparency = 1
+                        end
+
+                        if v[4] then
+                            v382.TextureID = "rbxassetid://" .. v[4]
+                        end
+                    end
+                end
+
+                return
+            end
+
+            local v383 = p35:FindFirstChild("Right Leg")
+
+            if not v383 then
+                return
+            end
+
+            v383.Transparency = 1
+
+            local PhantomShell = p35:FindFirstChild("PhantomShell")
+
+            if PhantomShell then
+                PhantomShell:Destroy()
+            end
+
+            local Part = Instance.new("Part")
+
+            Part.Name = "PhantomShell"
+            Part.Size = Vector3.new(1, 2, 1)
+            Part.CanCollide = false
+            Part.Massless = true
+            Part.CFrame = v383.CFrame * CFrame.new(0, 0.75, 0)
+            Part.Parent = p35
+
+            local WeldConstraint = Instance.new("WeldConstraint")
+
+            WeldConstraint.Part0 = Part
+            WeldConstraint.Part1 = v383
+            WeldConstraint.Parent = Part
+
+            local SpecialMesh = Instance.new("SpecialMesh")
+
+            SpecialMesh.MeshType = Enum.MeshType.FileMesh
+            SpecialMesh.MeshId = "rbxassetid://902942093"
+            SpecialMesh.TextureId = "rbxassetid://902843398"
+            SpecialMesh.Scale = Vector3.new(0.85, 1.25, 0.85)
+            SpecialMesh.Parent = Part
+        end
+
+        local LocalPlayer7 = game:GetService("Players").LocalPlayer
+
+        LocalPlayer7.CharacterAdded:Connect(function(character)
+            v103(character)
+            v104(character)
+        end)
+        t1.Visuals:Toggle({
+			Title = "Equip Headless",
+			Value = false,
+			Callback = function(p36)
+            getgenv().InvisibleHead = p36
+
+            if p36 and LocalPlayer7.Character then
+                v103(LocalPlayer7.Character)
+
+                return
+            end
+
+            if not p36 and LocalPlayer7.Character then
+                v6:Notify({
+						Title = "Aviso",
+						Content = "Reinicia tu personaje para revertir.",
+						Duration = 3
+					})
+            end
+        end
+		})
+        t1.Visuals:Toggle({
+			Title = "Equip Korblox",
+			Value = false,
+			Callback = function(p37)
+            getgenv().PhantomLeg = p37
+
+            if p37 and LocalPlayer7.Character then
+                v104(LocalPlayer7.Character)
+
+                return
+            end
+
+            if not p37 and LocalPlayer7.Character then
+                v6:Notify({
+						Title = "Aviso",
+						Content = "Reinicia tu personaje para revertir.",
+						Duration = 3
+					})
+            end
+        end
+		})
+        t1.Visuals:Section({
+			Title = "Animaciones"
+		})
+        t1.Visuals:Paragraph({
+			Title = "Script de Animación",
+			Desc = "Puedes equipate paquetes de animaciones y también elegir entre distintos tipos de saltos, correr, inactividad, etc"
+		})
+        t1.Visuals:Button({
+			Title = "Ejecutar Script de Animaciones",
+			Callback = function()
+            loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/2b1a1e4dd23e3419902187e162baf26f.lua"))()
+            v6:Notify({
+					Title = "Animación",
+					Content = "Script de animación cargado exitosamente.",
+					Duration = 3
+				})
+        end
+		})
+
+        local t13 = {
+			WalkSpeedActive = false,
+			WalkSpeedValue = 16
+		}
+
+        task.spawn(function()
+            while true do
+                if t13.WalkSpeedActive then
+                    local Character = LocalPlayer.Character
+
+                    if Character then
+                        local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+                        if Humanoid then
+                            Humanoid.WalkSpeed = t13.WalkSpeedValue
+                        end
+                    end
+                end
+
+                task.wait(0.25)
+            end
+        end)
+        t1.Player:Section({
+			Title = "Modificaciones de Movimiento"
+		})
+        t1.Player:Toggle({
+			Title = "Activar Velocidad",
+			Desc = "Fuerza la velocidad de movimiento personalizada.",
+			Default = false,
+			Callback = function(p38)
+            t13.WalkSpeedActive = p38
+
+            if not p38 and LocalPlayer.Character then
+                local Humanoid = LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+
+                if Humanoid then
+                    Humanoid.WalkSpeed = 16
+                end
+            end
+        end
+		})
+
+        local Player = t1.Player
+        local Slider = Player.Slider
+        local t14 = {
+			Min = 0,
+			Max = 100,
+			Default = 16
+		}
+
+        Slider(Player, {
+			Title = "Cambiar Tipo de Velocidad",
+			Desc = "16 es la velocidad normal. Prueba entre 20 y 30 para ir rápido y discreto.",
+			Step = 1,
+			Value = t14,
+			Callback = function(p39)
+            t13.WalkSpeedValue = p39
+        end
+		})
+
+        local t15 = {
+			GlitchEnabled = false,
+			GlitchSpeed = 18
+		}
+
+        RunService.Heartbeat:Connect(function()
+            if not t15.GlitchEnabled then
+                return
+            end
+
+            local Character = LocalPlayer.Character
+
+            if not Character then
+                return
+            end
+
+            local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+            local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+            if Humanoid and HumanoidRootPart and (Humanoid:GetState() == Enum.HumanoidStateType.Freefall and Humanoid.MoveDirection.Magnitude > 0) then
+                HumanoidRootPart.Velocity = Vector3.new(Humanoid.MoveDirection.X * t15.GlitchSpeed, HumanoidRootPart.Velocity.Y, Humanoid.MoveDirection.Z * t15.GlitchSpeed)
+            end
+        end)
+        t1.Player:Section({
+			Title = "Glitch de Velocidad"
+		})
+        t1.Player:Toggle({
+			Title = "Speed Glitch",
+			Desc = "Activa una simulación de speed glitch puedes combinar con un objeto para mayor credibilidad",
+			Default = false,
+			Callback = function(p40)
+            t15.GlitchEnabled = p40
+        end
+		})
+
+        local Player2 = t1.Player
+        local Slider2 = Player2.Slider
+        local t16 = {
+			Min = 18,
+			Max = 100,
+			Default = 18
+		}
+
+        Slider2(Player2, {
+			Title = "Velocidad de Glitch",
+			Desc = "Velocidad aplicada al estar en el aire tras saltar.",
+			Step = 1,
+			Value = t16,
+			Callback = function(p41)
+            t15.GlitchSpeed = p41
+        end
+		})
+    end
+
+    local t17 = {
+		InfiniteJumpActive = false
+	}
+
+    UserInputService.JumpRequest:Connect(function()
+        if t17.InfiniteJumpActive then
+            local Character = LocalPlayer.Character
+
+            if Character then
+                local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+                if Humanoid then
+                    Humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+                end
+            end
+        end
+    end)
+    t1.Player:Section({
+		Title = "Modificación de Salto"
+	})
+    t1.Player:Toggle({
+		Title = "Infinite Jump",
+		Desc = "Permite saltar infinitas veces en el aire.",
+		Default = false,
+		Callback = function(p42)
+        t17.InfiniteJumpActive = p42
+    end
+	})
+
+    local t18 = {
+		NoclipActive = false
+	}
+
+    local function v116(_)
+        if _G.NoclipConnection then
+            _G.NoclipConnection:Disconnect()
+        end
+
+        _G.NoclipConnection = RunService.Stepped:Connect(function()
+            if t18.NoclipActive then
+                local Character = LocalPlayer.Character
+
+                if Character then
+                    local GetDescendants = Character.GetDescendants
+
+                    for _, v in ipairs(GetDescendants(Character)) do
+                        if v:IsA("BasePart") then
+                            v.CanCollide = false
+                        end
+                    end
+                end
+            end
+        end)
+    end
+
+    LocalPlayer.CharacterAdded:Connect(function(character)
+        v116(character)
+    end)
+
+    if LocalPlayer.Character then
+        v116(LocalPlayer.Character)
+    end
+
+    t1.Player:Section({
+		Title = "Atravesar Paredes"
+	})
+    t1.Player:Toggle({
+		Title = "Noclip",
+		Desc = "Atraviesa paredes. No se desactiva al respawnear.",
+		Default = false,
+		Callback = function(p44)
+        t18.NoclipActive = p44
+    end
+	})
+
+    local t19 = {
+		AntiFlingActive = false
+	}
+
+    RunService.Stepped:Connect(function()
+        if t19.AntiFlingActive then
+            local Character = LocalPlayer.Character
+            local v408 = Character and Character:FindFirstChild("HumanoidRootPart")
+
+            if v408 and v408.AssemblyAngularVelocity.Magnitude > 50 then
+                v408.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+                v408.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+            end
+
+            for _, player in ipairs(Players:GetPlayers()) do
+                if player ~= LocalPlayer and player.Character then
+                    for _, descendant in ipairs(player.Character:GetDescendants()) do
+                        if descendant:IsA("BasePart") then
+                            descendant.CanCollide = false
+                        end
+                    end
+                end
+            end
+        end
+    end)
+    t1.Player:Section({
+		Title = "Anti Cheats"
+	})
+    t1.Player:Toggle({
+		Title = "Anti-Fling",
+		Desc = "Evita que otros jugadores te lancen volando por el mapa.",
+		Default = false,
+		Callback = function(p45)
+        t19.AntiFlingActive = p45
+    end
+	})
+    t1.Player:Section({
+		Title = "FLY INDETECTABLE"
+	})
+    u118 = false
+    u119 = nil
+
+    local function v120()
+        if u119 then
+            return
+        end
+        local UserInputService2 = game:GetService("UserInputService")
+        local RunService2 = game:GetService("RunService")
+        local Workspace = game:GetService("Workspace")
+        local LocalPlayer8 = game:GetService("Players").LocalPlayer
+        local CurrentCamera = Workspace.CurrentCamera
+        local v419 = UserInputService2.TouchEnabled and not UserInputService2.KeyboardEnabled
+        local ScreenGui = Instance.new("ScreenGui")
+        ScreenGui.Name = "JesúsHub_Fly"
+        ScreenGui.Parent = game.CoreGui
+        u119 = ScreenGui
+        local Frame = Instance.new("Frame")
+        Frame.Name = "MainFrame"
+        Frame.Parent = ScreenGui
+        Frame.BackgroundColor3 = Color3.fromRGB(35, 35, 45)
+        Frame.BorderColor3 = Color3.fromRGB(60, 60, 75)
+        Frame.BorderSizePixel = 1
+        Frame.Position = UDim2.new(0.75, 0, 0.1, 0)
+        Frame.Size = UDim2.new(0, 210, 0, 115)
+        Frame.Active = true
+        Frame.Draggable = true
+        local Frame2 = Instance.new("Frame")
+        Frame2.Name = "TitleBar"
+        Frame2.Parent = Frame
+        Frame2.BackgroundColor3 = Color3.fromRGB(45, 45, 55)
+        Frame2.Size = UDim2.new(1, 0, 0, 25)
+        local TextLabel = Instance.new("TextLabel")
+        TextLabel.Name = "TitleLabel"
+        TextLabel.Parent = Frame2
+        TextLabel.BackgroundTransparency = 1
+        TextLabel.Position = UDim2.new(0.05, 0, 0, 0)
+        TextLabel.Size = UDim2.new(0.6, 0, 1, 0)
+        TextLabel.Font = Enum.Font.SourceSansSemibold
+        TextLabel.Text = not v419 and "FLY PC" or "FLY MÓVIL"
+        TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextLabel.TextSize = 16
+        TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+        local TextButton = Instance.new("TextButton")
+        TextButton.Name = "CloseButton"
+        TextButton.Parent = Frame2
+        TextButton.BackgroundColor3 = Color3.fromRGB(200, 50, 50)
+        TextButton.Position = UDim2.new(0.88, 0, 0.1, 0)
+        TextButton.Size = UDim2.new(0, 20, 0, 20)
+        TextButton.Font = Enum.Font.SourceSansBold
+        TextButton.Text = "X"
+        TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextButton.TextSize = 18
+        local TextButton2 = Instance.new("TextButton")
+        TextButton2.Name = "MinimizeButton"
+        TextButton2.Parent = Frame2
+        TextButton2.BackgroundColor3 = Color3.fromRGB(100, 100, 100)
+        TextButton2.Position = UDim2.new(0.78, 0, 0.1, 0)
+        TextButton2.Size = UDim2.new(0, 20, 0, 20)
+        TextButton2.Font = Enum.Font.SourceSansBold
+        TextButton2.Text = "-"
+        TextButton2.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextButton2.TextSize = 24
+        local Frame3 = Instance.new("Frame")
+        Frame3.Name = "ButtonContainer"
+        Frame3.Parent = Frame
+        Frame3.BackgroundTransparency = 1
+        Frame3.Position = UDim2.new(0, 0, 0, 30)
+        Frame3.Size = UDim2.new(1, 0, 1, -30)
+        Frame3.Visible = true
+        local TextButton3 = Instance.new("TextButton")
+        TextButton3.Name = "PlusButton"
+        TextButton3.Parent = Frame3
+        TextButton3.BackgroundColor3 = Color3.fromRGB(100, 50, 150)
+        TextButton3.Position = UDim2.new(0.05, 0, 0.1, 0)
+        TextButton3.Size = UDim2.new(0, 80, 0, 35)
+        TextButton3.Font = Enum.Font.SourceSansBold
+        TextButton3.Text = "+"
+        TextButton3.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextButton3.TextSize = 24
+        local TextButton4 = Instance.new("TextButton")
+        TextButton4.Name = "MinusButton"
+        TextButton4.Parent = Frame3
+        TextButton4.BackgroundColor3 = Color3.fromRGB(50, 150, 100)
+        TextButton4.Position = UDim2.new(0.05, 0, 0.6, 0)
+        TextButton4.Size = UDim2.new(0, 80, 0, 35)
+        TextButton4.Font = Enum.Font.SourceSansBold
+        TextButton4.Text = "-"
+        TextButton4.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextButton4.TextSize = 24
+        local TextLabel2 = Instance.new("TextLabel")
+        TextLabel2.Name = "CreditsLabel"
+        TextLabel2.Parent = Frame3
+        TextLabel2.BackgroundColor3 = Color3.fromRGB(100, 50, 150)
+        TextLabel2.Position = UDim2.new(0.55, 0, 0.1, 0)
+        TextLabel2.Size = UDim2.new(0, 80, 0, 35)
+        TextLabel2.Font = Enum.Font.SourceSansSemibold
+        TextLabel2.Text = "By:JesúsHub"
+        TextLabel2.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextLabel2.TextSize = 14
+        local TextLabel3 = Instance.new("TextLabel")
+        TextLabel3.Name = "SpeedLabel"
+        TextLabel3.Parent = Frame3
+        TextLabel3.BackgroundColor3 = Color3.fromRGB(200, 120, 30)
+        TextLabel3.Position = UDim2.new(0.55, 0, 0.6, 0)
+        TextLabel3.Size = UDim2.new(0, 40, 0, 35)
+        TextLabel3.Font = Enum.Font.SourceSansBold
+        TextLabel3.Text = "1"
+        TextLabel3.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextLabel3.TextSize = 18
+        local TextButton5 = Instance.new("TextButton")
+        TextButton5.Name = "FlyButton"
+        TextButton5.Parent = Frame3
+        TextButton5.BackgroundColor3 = Color3.fromRGB(50, 150, 50)
+        TextButton5.Position = UDim2.new(0.75, 0, 0.6, 0)
+        TextButton5.Size = UDim2.new(0, 40, 0, 35)
+        TextButton5.Font = Enum.Font.SourceSansBold
+        TextButton5.Text = "fly"
+        TextButton5.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextButton5.TextSize = 18
+        local u432 = false
+        local n3 = 1
+        local connection
+        local CameraMinZoomDistance = LocalPlayer8.CameraMinZoomDistance
+        local CameraMaxZoomDistance = LocalPlayer8.CameraMaxZoomDistance
+        local function v437()
+            if u432 then
+                return
+            end
+
+            u432 = true
+            TextButton5.Text = "unfly"
+            TextButton5.BackgroundColor3 = Color3.fromRGB(180, 50, 50)
+
+            local Character = LocalPlayer8.Character
+
+            if not Character or not Character:FindFirstChild("HumanoidRootPart") then
+                return
+            end
+
+            local HumanoidRootPart = Character.HumanoidRootPart
+            local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+            if Humanoid then
+                Humanoid.PlatformStand = true
+            end
+
+            CameraMinZoomDistance = LocalPlayer8.CameraMinZoomDistance
+            CameraMaxZoomDistance = LocalPlayer8.CameraMaxZoomDistance
+            LocalPlayer8.CameraMinZoomDistance = 0.5
+            LocalPlayer8.CameraMaxZoomDistance = 0.5
+            connection = RunService2.RenderStepped:Connect(function(dt)
+                local v727 = not u432
+
+                if not v727 then
+                    v727 = not Character or (not Character.Parent or not HumanoidRootPart.Parent)
+                end
+
+                if v727 then
+                    if connection then
+                        connection:Disconnect()
+                    end
+
+                    return
+                end
+
+                local CurrentCameraCFrame = CurrentCamera.CFrame
+
+                if v419 then
+                    HumanoidRootPart.CFrame = HumanoidRootPart.CFrame + CurrentCameraCFrame.LookVector * (n3 * 20 * dt)
+                    HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+
+                    return
+                end
+
+                local v729 = Humanoid and Humanoid.MoveDirection or Vector3.new(0, 0, 0)
+
+                if v729.Magnitude > 0 then
+                    local v730 = CurrentCameraCFrame.RightVector * v729.X + CurrentCameraCFrame.LookVector * (v729.Z * -1)
+
+                    HumanoidRootPart.CFrame = HumanoidRootPart.CFrame + v730 * (n3 * 25 * dt)
+                    HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+
+                    return
+                end
+
+                HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+            end)
+        end
+        local function v438()
+            u432 = false
+            TextButton5.Text = "fly"
+            TextButton5.BackgroundColor3 = Color3.fromRGB(50, 150, 50)
+
+            if connection then
+                connection:Disconnect()
+            end
+
+            LocalPlayer8.CameraMinZoomDistance = CameraMinZoomDistance
+            LocalPlayer8.CameraMaxZoomDistance = CameraMaxZoomDistance
+
+            if LocalPlayer8.Character then
+                local Humanoid = LocalPlayer8.Character:FindFirstChildOfClass("Humanoid")
+
+                if Humanoid then
+                    Humanoid.PlatformStand = false
+                end
+
+                local HumanoidRootPart = LocalPlayer8.Character:FindFirstChild("HumanoidRootPart")
+
+                if HumanoidRootPart then
+                    HumanoidRootPart.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+                end
+            end
+        end
+        TextButton3.MouseButton1Click:Connect(function()
+            n3 += 1
+            TextLabel3.Text = tostring(n3)
+        end)
+        TextButton4.MouseButton1Click:Connect(function()
+            if n3 > 1 then
+                n3 -= 1
+                TextLabel3.Text = tostring(n3)
+            end
+        end)
+        TextButton5.MouseButton1Click:Connect(function()
+            if not u432 then
+                v437()
+
+                return
+            end
+
+            v438()
+        end)
+        TextButton2.MouseButton1Click:Connect(function()
+            Frame.Size = UDim2.new(0, 210, 0, 25)
+            Frame3.Visible = false
+            TextButton2.Text = "+"
+        end)
+        TextButton.MouseButton1Click:Connect(function()
+            v438()
+            ScreenGui:Destroy()
+            u119 = nil
+            u118 = false
+        end)
+    end
+    local function v121()
+        if u119 then
+            u119:Destroy()
+        end
+    end
+
+    t1.Player:Toggle({
+		Title = "Fly GUI Indetectable",
+		Description = "Muestra u oculta la ventana flotante de vuelo en pantalla.",
+		Default = false,
+		Callback = function(p46)
+        u118 = p46
+
+        if p46 then
+            v120()
+            pcall(function()
+                v6:Notify({
+						Title = "JesúsHub",
+						Content = "Fly GUI activado",
+						Duration = 1.5
+					})
+            end)
+
+            return
+        end
+
+        v121()
+        pcall(function()
+            v6:Notify({
+					Title = "JesúsHub",
+					Content = "Fly GUI desactivado",
+					Duration = 1.5
+				})
+        end)
+    end
+	})
+    t1.Funny:Section({
+		Title = "MS & FPS"
+	})
+
+    local s2 = "JesúsHub_FPS_Ping"
+    local CoreGui = game:GetService("CoreGui")
+    local Stats = game:GetService("Stats")
+    local RunService3 = game:GetService("RunService")
+
+    if CoreGui:FindFirstChild(s2) then
+        CoreGui[s2]:Destroy()
+    end
+
+    local ScreenGui = Instance.new("ScreenGui")
+
+    ScreenGui.Name = s2
+    ScreenGui.DisplayOrder = 2147483647
+    ScreenGui.IgnoreGuiInset = true
+    ScreenGui.Enabled = false
+    ScreenGui.Parent = CoreGui
+
+    local function v127(p47, p48)
+        local TextLabel = Instance.new("TextLabel")
+
+        TextLabel.Name = p48
+        TextLabel.Size = UDim2.new(0, 100, 0, 25)
+        TextLabel.Position = p47
+        TextLabel.BackgroundTransparency = 1
+        TextLabel.TextStrokeTransparency = 0
+        TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextLabel.TextScaled = true
+        TextLabel.Font = Enum.Font.SourceSansBold
+        TextLabel.TextXAlignment = Enum.TextXAlignment.Right
+        TextLabel.Parent = ScreenGui
+
+        return TextLabel
+    end
+
+    local v128 = v127(UDim2.new(1, -210, 0, 10), "FPSLabel")
+    local v129 = v127(UDim2.new(1, -110, 0, 10), "PingLabel")
+
+    n4 = 0
+
+    local timestamp = tick()
+
+    RunService3.RenderStepped:Connect(function()
+        n4 += 1
+
+        local timestamp2 = tick()
+
+        if timestamp2 - timestamp >= 1 then
+            local v444 = math.floor(n4 / (timestamp2 - timestamp))
+
+            v128.Text = v444 .. " FPS"
+
+            if v444 >= 60 then
+                v128.TextColor3 = Color3.fromRGB(0, 255, 0)
+
+                return
+            end
+
+            if v444 >= 30 then
+                v128.TextColor3 = Color3.fromRGB(255, 255, 0)
+
+                return
+            end
+
+            v128.TextColor3 = Color3.fromRGB(255, 0, 0)
+        end
+    end)
+    task.spawn(function()
+        while true do
+            local ok, result = pcall(function()
+                return Stats.Network.ServerStatsItem["Data Ping"]:GetValue()
+            end)
+            local v449 = math.floor(ok and (result > 0 and result) or 0)
+
+            if v449 > 0 then
+                v129.Text = v449 .. " ms"
+
+                if v449 < 110 then
+                    v129.TextColor3 = Color3.fromRGB(0, 255, 0)
+                elseif v449 < 300 then
+                    v129.TextColor3 = Color3.fromRGB(255, 255, 0)
+                else
+                    v129.TextColor3 = Color3.fromRGB(255, 0, 0)
+                end
+            else
+                v129.Text = "..."
+            end
+
+            task.wait(1)
+        end
+    end)
+    RunService3.Heartbeat:Connect(function()
+        if ScreenGui.Parent ~= CoreGui then
+            ScreenGui.Parent = CoreGui
+        end
+    end)
+    t1.Funny:Toggle({
+		Title = "Mostrar FPS y Ping",
+		Desc = "Muestra un contador en tiempo real de los FPS y la latencia.",
+		Default = false,
+		Callback = function(p49)
+        ScreenGui.Enabled = p49
+    end
+	})
+    t1.Funny:Section({
+		Title = "Rendimiento"
+	})
+    t1.Funny:Toggle({
+		Title = "Ultra FPS Boost Anti Lag",
+		Desc = "Optimiza gráficos, elimina texturas pesadas y mejora los FPS.",
+		Default = false,
+		Callback = function(p50)
+        if p50 then
+            local Lighting = game:GetService("Lighting")
+            local Terrain = workspace:FindFirstChildOfClass("Terrain")
+
+            pcall(function()
+                settings().Rendering.QualityLevel = Enum.QualityLevel.Level01
+            end)
+            Lighting.GlobalShadows = false
+            Lighting.FogEnd = 9000000000
+            Lighting.Brightness = 2
+            Lighting.ClockTime = 14
+            Lighting.EnvironmentDiffuseScale = 0
+            Lighting.EnvironmentSpecularScale = 0
+            pcall(function()
+                for _, child in ipairs(Lighting:GetChildren()) do
+                    if child:IsA("PostEffect") then
+                        child.Enabled = false
+                    end
+                end
+            end)
+            task.spawn(function()
+                for _, descendant in ipairs(workspace:GetDescendants()) do
+                    if descendant:IsA("BasePart") then
+                        descendant.Material = Enum.Material.Plastic
+                        descendant.Reflectance = 0
+                        descendant.CastShadow = false
+                    elseif descendant:IsA("Decal") or descendant:IsA("Texture") then
+                        descendant.Transparency = 1
+                    else
+                        local v665 = descendant:IsA("ParticleEmitter")
+
+                        if not v665 then
+                            v665 = descendant:IsA("Trail")
+
+                            if not v665 then
+                                v665 = descendant:IsA("Smoke") or (descendant:IsA("Fire") or descendant:IsA("Sparkles"))
+                            end
+                        end
+
+                        if v665 then
+                            descendant.Enabled = false
+                        end
+                    end
+                end
+            end)
+
+            if Terrain then
+                Terrain.WaterWaveSize = 0
+                Terrain.WaterWaveSpeed = 0
+                Terrain.WaterReflectance = 0
+                Terrain.WaterTransparency = 1
+            end
+
+            pcall(function()
+                v6:Notify({
+						Title = "Anti-Lag Activado",
+						Content = "Rendimiento optimizado para el juego.",
+						Duration = 3
+					})
+            end)
+
+            return
+        end
+
+        pcall(function()
+            v6:Notify({
+					Title = "Anti-Lag Desactivado",
+					Content = "Esta acción no revertirá el borrado de las texturas, sal del juego y vuelve a entrar.",
+					Duration = 3.5
+				})
+        end)
+    end
+	})
+    t1.Funny:Section({
+		Title = "Invisibilidad"
+	})
+    t1.Funny:Toggle({
+		Title = "Invisible Walk",
+		Value = false,
+		Callback = function(p51)
+        local LocalPlayer9 = game.Players.LocalPlayer
+        local InvisibleUI_Dark = LocalPlayer9.PlayerGui:FindFirstChild("InvisibleUI_Dark")
+
+        if p51 then
+            if InvisibleUI_Dark then
+                pcall(function()
+                    v6:Notify({
+							Title = "Script de Invisibilidad activado 👻",
+							Content = "Ya está en ejecución.",
+							Duration = 2
+						})
+                end)
+
+                return
+            end
+            local u457
+            local Humanoid
+            local HumanoidRootPart
+            local u460 = false
+            local t20 = {}
+            local function v462(p52)
+                if not p52 then
+                    p52 = LocalPlayer9.Character or LocalPlayer9.CharacterAdded:Wait()
+                end
+
+                u457 = p52
+                Humanoid = u457:WaitForChild("Humanoid")
+                HumanoidRootPart = u457:WaitForChild("HumanoidRootPart")
+                t20 = {}
+
+                for _, descendant in pairs(u457:GetDescendants()) do
+                    if descendant:IsA("BasePart") and descendant.Transparency == 0 then
+                        table.insert(t20, descendant)
+                    end
+                end
+
+                for _, v in pairs(t20) do
+                    if v and v.Parent then
+                        v.Transparency = not u460 and 0 or 0.5
+                    end
+                end
+            end
+            local ScreenGui2 = Instance.new("ScreenGui")
+            ScreenGui2.Name = "InvisibleUI_Dark"
+            ScreenGui2.ResetOnSpawn = false
+            ScreenGui2.Parent = LocalPlayer9:WaitForChild("PlayerGui")
+            local Frame = Instance.new("Frame")
+            Frame.Size = UDim2.new(0, 200, 0, 110)
+            Frame.Position = UDim2.new(0.5, -100, 0.15, 0)
+            Frame.BackgroundColor3 = Color3.fromRGB(22, 22, 26)
+            Frame.BorderColor3 = Color3.fromRGB(45, 45, 55)
+            Frame.BorderSizePixel = 1
+            Frame.Active = true
+            Frame.Draggable = true
+            Frame.Parent = ScreenGui2
+            local UICorner = Instance.new("UICorner")
+            UICorner.CornerRadius = UDim.new(0, 6)
+            UICorner.Parent = Frame
+            local TextLabel = Instance.new("TextLabel")
+            TextLabel.Name = "CreditLabel"
+            TextLabel.Size = UDim2.new(1, 0, 0, 15)
+            TextLabel.Position = UDim2.new(0, 0, 0, 5)
+            TextLabel.BackgroundTransparency = 1
+            TextLabel.Font = Enum.Font.SourceSansSemibold
+            TextLabel.Text = "Invisible Walk / By: JesúsHub"
+            TextLabel.TextColor3 = Color3.fromRGB(130, 130, 150)
+            TextLabel.TextSize = 12
+            TextLabel.Parent = Frame
+            local TextButton = Instance.new("TextButton")
+            TextButton.Size = UDim2.new(0, 90, 0, 32)
+            TextButton.Position = UDim2.new(0, 8, 0, 26)
+            TextButton.Text = "Invisible"
+            TextButton.Font = Enum.Font.SourceSansSemibold
+            TextButton.TextSize = 15
+            TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+            TextButton.BackgroundColor3 = Color3.fromRGB(180, 45, 45)
+            TextButton.BorderSizePixel = 0
+            TextButton.Parent = Frame
+            local UICorner2 = Instance.new("UICorner")
+            UICorner2.CornerRadius = UDim.new(0, 4)
+            UICorner2.Parent = TextButton
+            local TextButton6 = Instance.new("TextButton")
+            TextButton6.Size = UDim2.new(0, 84, 0, 32)
+            TextButton6.Position = UDim2.new(0, 106, 0, 26)
+            TextButton6.Text = "Hide uwu"
+            TextButton6.Font = Enum.Font.SourceSansSemibold
+            TextButton6.TextSize = 14
+            TextButton6.TextColor3 = Color3.fromRGB(220, 220, 230)
+            TextButton6.BackgroundColor3 = Color3.fromRGB(40, 40, 50)
+            TextButton6.BorderColor3 = Color3.fromRGB(60, 60, 75)
+            TextButton6.BorderSizePixel = 1
+            TextButton6.Parent = Frame
+            local UICorner3 = Instance.new("UICorner")
+            UICorner3.CornerRadius = UDim.new(0, 4)
+            UICorner3.Parent = TextButton6
+            local TextLabel4 = Instance.new("TextLabel")
+            TextLabel4.Name = "TiktokLabel"
+            TextLabel4.Size = UDim2.new(1, -16, 0, 18)
+            TextLabel4.Position = UDim2.new(0, 8, 0, 68)
+            TextLabel4.BackgroundTransparency = 1
+            TextLabel4.Font = Enum.Font.SourceSansItalic
+            TextLabel4.Text = "https://www.tiktok.com/@jesus_acm4"
+            TextLabel4.TextColor3 = Color3.fromRGB(150, 150, 175)
+            TextLabel4.TextSize = 13
+            TextLabel4.TextXAlignment = Enum.TextXAlignment.Center
+            TextLabel4.Parent = Frame
+            TextButton.MouseButton1Click:Connect(function()
+                u460 = not u460
+
+                for _, v in pairs(t20) do
+                    if v and v.Parent then
+                        v.Transparency = not u460 and 0 or 0.5
+                    end
+                end
+
+                TextButton.BackgroundColor3 = u460 and Color3.fromRGB(50, 150, 75) or Color3.fromRGB(180, 45, 45)
+                TextButton.Text = not u460 and "Invisible" or "Visible"
+            end)
+            TextButton6.MouseButton1Click:Connect(function()
+                if TextButton6.Text == "Hide uwu" or TextButton6.Text == "Hide" then
+                    TextLabel.Visible = false
+                    TextButton.Visible = false
+                    TextLabel4.Visible = false
+                    TextButton6.Text = "Show"
+                    Frame.Size = UDim2.new(0, 90, 0, 32)
+                    TextButton6.Size = UDim2.new(1, 0, 1, 0)
+                    TextButton6.Position = UDim2.new(0, 0, 0, 0)
+
+                    return
+                end
+
+                TextLabel.Visible = true
+                TextButton.Visible = true
+                TextLabel4.Visible = true
+                TextButton6.Text = "Hide uwu"
+                Frame.Size = UDim2.new(0, 200, 0, 110)
+                TextButton.Size = UDim2.new(0, 90, 0, 32)
+                TextButton.Position = UDim2.new(0, 8, 0, 26)
+                TextButton6.Size = UDim2.new(0, 84, 0, 32)
+                TextButton6.Position = UDim2.new(0, 106, 0, 26)
+            end)
+            v462(LocalPlayer9.Character)
+            local t21 = {
+					[1] = LocalPlayer9:GetMouse().KeyDown:Connect(function(p53)
+                if p53 == "g" then
+                    u460 = not u460
+
+                    for _, v in pairs(t20) do
+                        if v and v.Parent then
+                            v.Transparency = not u460 and 0 or 0.5
+                        end
+                    end
+
+                    TextButton.BackgroundColor3 = u460 and Color3.fromRGB(50, 150, 75) or Color3.fromRGB(180, 45, 45)
+                    TextButton.Text = not u460 and "Invisible" or "Visible"
+                end
+            end),
+					[2] = game:GetService("RunService").Heartbeat:Connect(function()
+                local v678 = u460
+
+                if v678 then
+                    v678 = HumanoidRootPart
+
+                    if v678 then
+                        v678 = HumanoidRootPart.Parent and (Humanoid and Humanoid.Parent)
+                    end
+                end
+
+                if v678 then
+                    local HumanoidRootPartCFrame = HumanoidRootPart.CFrame
+                    local CameraOffset = Humanoid.CameraOffset
+                    local v681 = HumanoidRootPartCFrame * CFrame.new(0, -200000, 0)
+
+                    HumanoidRootPart.CFrame = v681
+                    Humanoid.CameraOffset = v681:ToObjectSpace(CFrame.new(HumanoidRootPartCFrame.Position)).Position
+                    game:GetService("RunService").RenderStepped:Wait()
+                    HumanoidRootPart.CFrame = HumanoidRootPartCFrame
+                    Humanoid.CameraOffset = CameraOffset
+                end
+            end),
+					[3] = LocalPlayer9.CharacterAdded:Connect(function(character)
+                v462(character)
+            end)
+				}
+            _G.InvisibleWalkConnections = t21
+            pcall(function()
+                v6:Notify({
+						Title = "JesúsHub",
+						Content = "Invisible FE Cargado",
+						Duration = 1.5
+					})
+            end)
+
+            return
+        end
+
+        if InvisibleUI_Dark then
+            InvisibleUI_Dark:Destroy()
+        end
+
+        if _G.InvisibleWalkConnections then
+            for _, v in pairs(_G.InvisibleWalkConnections) do
+                if v then
+                    v:Disconnect()
+                end
+            end
+
+            _G.InvisibleWalkConnections = nil
+        end
+
+        if LocalPlayer9.Character then
+
+            for v477, v478 in pairs(LocalPlayer9.Character:GetDescendants()) do
+
+                if v478:IsA("BasePart") then
+                    v478.Transparency = 0
+                end
+            end
+            local Humanoid = LocalPlayer9.Character:FindFirstChildOfClass("Humanoid")
+            if Humanoid then
+                Humanoid.CameraOffset = Vector3.new(0, 0, 0)
+            end
+        end
+
+        pcall(function()
+            v6:Notify({
+					Title = "JesúsHub",
+					Content = "Invisible Walk Desactivado",
+					Duration = 1
+				})
+        end)
+    end
+	})
+    t1.Funny:Section({
+		Title = "InvisFly JesúsHub"
+	})
+    t1.Funny:Toggle({
+		Title = "InvisFly JesúsHub",
+		Description = "Activa la herramienta de vuelo invisible con cámara oculta.",
+		Value = false,
+		Callback = function(p54)
+        local Players6 = game:GetService("Players")
+        local RunService4 = game:GetService("RunService")
+        local Workspace = game:GetService("Workspace")
+        local LocalPlayer10 = Players6.LocalPlayer
+        local CurrentCamera = Workspace.CurrentCamera
+
+        pcall(function()
+            local Backpack = LocalPlayer10:FindFirstChild("Backpack")
+
+            if Backpack then
+                local v684 = Backpack:FindFirstChild("InvisFly JesúsHub")
+
+                if v684 then
+                    v684:Destroy()
+                end
+            end
+
+            if LocalPlayer10.Character then
+                local v685 = LocalPlayer10.Character:FindFirstChild("InvisFly JesúsHub")
+
+                if v685 then
+                    v685:Destroy()
+                end
+            end
+        end)
+
+        if p54 then
+            local u486 = false
+            local connection
+            local connection2
+            local Part
+            local Animate
+            local t22 = {}
+            local Tool = Instance.new("Tool")
+            Tool.Name = "InvisFly JesúsHub"
+            Tool.RequiresHandle = false
+            local function v493(p55)
+                for _, v in pairs(t22) do
+                    if v and v.Parent then
+                        v.Transparency = not p55 and 0 or 0.5
+                    end
+                end
+            end
+            local function v494(p56)
+                t22 = {}
+
+                local GetDescendants = p56.GetDescendants
+
+                for _, v in pairs(GetDescendants(p56)) do
+                    if v:IsA("BasePart") and v.Transparency == 0 then
+                        table.insert(t22, v)
+                    end
+                end
+            end
+            local function v495()
+                if u486 then
+                    return
+                end
+
+                u486 = true
+
+                local Character = LocalPlayer10.Character
+
+                if not Character or not Character:FindFirstChild("HumanoidRootPart") then
+                    return
+                end
+
+                local HumanoidRootPart = Character.HumanoidRootPart
+                local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+                v494(Character)
+                v493(true)
+                Animate = Character:FindFirstChild("Animate")
+
+                if Animate then
+                    Animate.Enabled = false
+                end
+
+                for _, descendant in ipairs(Character:GetDescendants()) do
+                    if descendant:IsA("Motor6D") then
+                        descendant.CurrentAngle = 0
+                        descendant.Part1 = nil
+                    end
+                end
+
+                Part = Instance.new("Part")
+                Part.Size = Vector3.new(1, 1, 1)
+                Part.Transparency = 1
+                Part.Anchored = true
+                Part.CanCollide = false
+                Part.CFrame = HumanoidRootPart.CFrame
+                Part.Parent = workspace
+
+                local WeldConstraint = Instance.new("WeldConstraint")
+
+                WeldConstraint.Part0 = Part
+                WeldConstraint.Part1 = HumanoidRootPart
+                WeldConstraint.Parent = Part
+                connection = RunService4.RenderStepped:Connect(function(dt)
+                    local v732 = not u486
+
+                    if not v732 then
+                        v732 = not Character or (not Character.Parent or (not HumanoidRootPart.Parent or not Part))
+                    end
+
+                    if v732 then
+                        if connection then
+                            connection:Disconnect()
+                        end
+
+                        return
+                    end
+
+                    if not Humanoid then
+                        return
+                    end
+
+                    local MoveDirection = Humanoid.MoveDirection
+
+                    if MoveDirection.Magnitude > 0 then
+                        local CurrentCameraCFrame = CurrentCamera.CFrame
+                        local v735 = CurrentCameraCFrame:VectorToObjectSpace(MoveDirection)
+                        local v736 = CurrentCameraCFrame:VectorToWorldSpace(Vector3.new(v735.X, 0, v735.Z))
+
+                        Part.CFrame = Part.CFrame + v736 * 50 * dt
+                    end
+
+                    HumanoidRootPart.CFrame = Part.CFrame
+                end)
+                connection2 = RunService4.Heartbeat:Connect(function()
+                    local v737 = u486
+
+                    if v737 then
+                        v737 = HumanoidRootPart
+
+                        if v737 then
+                            v737 = HumanoidRootPart.Parent and (Humanoid and (Humanoid.Parent and Part))
+                        end
+                    end
+
+                    if v737 then
+                        local PartCFrame = Part.CFrame
+                        local CameraOffset = Humanoid.CameraOffset
+                        local v740 = PartCFrame * CFrame.new(0, -200000, 0)
+
+                        HumanoidRootPart.CFrame = v740
+                        Humanoid.CameraOffset = v740:ToObjectSpace(CFrame.new(PartCFrame.Position)).Position
+                        RunService4.RenderStepped:Wait()
+                        HumanoidRootPart.CFrame = PartCFrame
+                        Humanoid.CameraOffset = CameraOffset
+                    end
+                end)
+            end
+            local function v496()
+                if connection then
+                    connection:Disconnect()
+                end
+
+                if connection2 then
+                    connection2:Disconnect()
+                end
+
+                if Part then
+                    Part:Destroy()
+                end
+
+                if LocalPlayer10.Character then
+                    v493(false)
+
+                    if Animate then
+                        Animate.Enabled = true
+                    end
+
+                    local Humanoid = LocalPlayer10.Character:FindFirstChildOfClass("Humanoid")
+
+                    if Humanoid then
+                        Humanoid.Health = Humanoid.Health
+                    end
+                end
+            end
+            Tool.Equipped:Connect(function()
+                v495()
+            end)
+            Tool.Unequipped:Connect(function()
+                v496()
+            end)
+            local function v497(p57)
+                task.wait(0.5)
+
+                local Backpack = LocalPlayer10:WaitForChild("Backpack", 5)
+
+                if Backpack then
+                    local ToolName = Backpack:FindFirstChild(Tool.Name)
+                    local ToolName2 = p57:FindFirstChild(Tool.Name)
+
+                    if ToolName then
+                        ToolName:Destroy()
+                    end
+
+                    if ToolName2 then
+                        ToolName2:Destroy()
+                    end
+
+                    Tool.Parent = Backpack
+                end
+            end
+            if LocalPlayer10.Character then
+                v497(LocalPlayer10.Character)
+            end
+            _G.InvisFlyCharAddedConn = LocalPlayer10.CharacterAdded:Connect(function(character)
+                v496()
+                v497(character)
+            end)
+            _G.InvisFlyActiveTool = Tool
+            v6:Notify({
+					Title = "InvisFly",
+					Content = "Herramienta añadida a tu mochila.",
+					Duration = 1.5
+				})
+
+            return
+        end
+
+        pcall(function()
+            if _G.InvisFlyCharAddedConn then
+                _G.InvisFlyCharAddedConn:Disconnect()
+                _G.InvisFlyCharAddedConn = nil
+            end
+
+            if _G.InvisFlyActiveTool then
+                _G.InvisFlyActiveTool:Destroy()
+                _G.InvisFlyActiveTool = nil
+            end
+
+            local Backpack = LocalPlayer10:FindFirstChild("Backpack")
+
+            if Backpack then
+                local v706 = Backpack:FindFirstChild("InvisFly JesúsHub")
+
+                if v706 then
+                    v706:Destroy()
+                end
+            end
+
+            if LocalPlayer10.Character then
+                local v707 = LocalPlayer10.Character:FindFirstChild("InvisFly JesúsHub")
+
+                if v707 then
+                    v707:Destroy()
+                end
+
+                for _, descendant in pairs(LocalPlayer10.Character:GetDescendants()) do
+                    if descendant:IsA("BasePart") then
+                        descendant.Transparency = 0
+                    end
+                end
+
+                local Animate = LocalPlayer10.Character:FindFirstChild("Animate")
+
+                if Animate then
+                    Animate.Enabled = true
+                end
+            end
+        end)
+        v6:Notify({
+				Title = "InvisFly",
+				Content = "Desactivado y limpiado correctamente.",
+				Duration = 1.5
+			})
+    end
+	})
+
+    local Players7 = game:GetService("Players")
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local LocalPlayer11 = Players7.LocalPlayer
+
+    u135 = nil
+
+    local v136 = LocalPlayer11
+    local GetCurrentPlayerData = ReplicatedStorage:FindFirstChild("GetCurrentPlayerData", true)
+
+    local function v138()
+        local ok, result = pcall(function()
+            if GetCurrentPlayerData then
+                return GetCurrentPlayerData:InvokeServer() or {}
+            end
+        end)
+        local v500 = not ok
+
+        if not v500 then
+            v500 = not result
+        end
+
+        if v500 then
+            return {}
+        end
+
+        local t23 = {}
+
+        for k, v in pairs(result) do
+            local v504 = k
+            local Role = v.Role
+
+            if Role == "Sheriff" or Role == "Hero" then
+                t23[v504] = "Sheriff"
+            elseif Role == "Murderer" then
+                t23[v504] = "Murderer"
+            else
+                t23[v504] = "Innocent"
+            end
+        end
+
+        return t23
+    end
+
+    u139 = nil
+    u140 = nil
+    u140 = false
+    u139 = nil
+    u135 = false
+    u141 = nil
+
+    function u141(p58)
+        if u135 then
+            return
+        end
+
+        u135 = true
+
+        local Character = v136.Character
+
+        if not Character then
+            u135 = false
+
+            return
+        end
+
+        local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+        local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+        if not Humanoid or not HumanoidRootPart then
+            u135 = false
+
+            return
+        end
+
+        local Character5 = p58.Character
+
+        if not Character5 then
+            u135 = false
+
+            return
+        end
+
+        local Humanoid2 = Character5:FindFirstChildOfClass("Humanoid")
+        local v512 = Character5:FindFirstChild("HumanoidRootPart") or Humanoid2 and Humanoid2.RootPart
+
+        if not v512 then
+            u135 = false
+
+            return
+        end
+
+        local HumanoidRootPartCFrame = HumanoidRootPart.CFrame
+        local BodyVelocity = Instance.new("BodyVelocity")
+
+        BodyVelocity.Name = "NexusFlingVelocity"
+        BodyVelocity.Velocity = Vector3.new(30000, 30000, 30000)
+        BodyVelocity.MaxForce = Vector3.new(1e999, 1e999, 1e999)
+        BodyVelocity.Parent = HumanoidRootPart
+        pcall(function()
+            Humanoid:SetStateEnabled(Enum.HumanoidStateType.Seated, false)
+        end)
+
+        local timestamp3 = tick()
+        local n5 = 0
+
+        if v512 and not (v512.Velocity.Magnitude > 500) then
+            if not (tick() - timestamp3 > 2.5) then
+            end
+        end
+
+        repeat
+            task.wait()
+
+            if HumanoidRootPart and (v512 and Humanoid2) then
+                local v517 = not (Humanoid2.MoveDirection.Magnitude > 0) and 0 or 4
+                local v518 = v512.Position + Humanoid2.MoveDirection * v517
+
+                n5 += 65;
+                (function(p59, p60)
+                    if not HumanoidRootPart or not p59 then
+                        return
+                    end
+
+                    HumanoidRootPart.CFrame = p60
+                    Character:SetPrimaryPartCFrame(p60)
+                    HumanoidRootPart.Velocity = Vector3.new(30000, 30000, 30000)
+                    HumanoidRootPart.RotVelocity = Vector3.new(30000, 30000, 30000)
+                end)(v512, CFrame.new(v518) * CFrame.Angles(0, math.rad(n5), 0) * CFrame.new(0, 0, 4) * CFrame.Angles(math.rad(n5 * 2), math.rad(n5), 0))
+            end
+        until not v512 or (v512.Velocity.Magnitude > 500 or tick() - timestamp3 > 2.5)
+
+        if BodyVelocity and BodyVelocity.Parent then
+            BodyVelocity:Destroy()
+        end
+
+        pcall(function()
+            Humanoid:SetStateEnabled(Enum.HumanoidStateType.Seated, true)
+        end)
+
+        local timestamp4 = tick()
+
+        if not ((HumanoidRootPart.Position - HumanoidRootPartCFrame.Position).Magnitude < 15) then
+            if not (tick() - timestamp4 > 1.5) then
+            end
+        end
+
+        repeat
+            local v520 = HumanoidRootPartCFrame + Vector3.new(0, 3, 0)
+
+            HumanoidRootPart.CFrame = v520
+            Character:SetPrimaryPartCFrame(v520)
+            HumanoidRootPart.Velocity = Vector3.zero
+            HumanoidRootPart.RotVelocity = Vector3.zero
+            task.wait()
+        until (HumanoidRootPart.Position - HumanoidRootPartCFrame.Position).Magnitude < 15 or tick() - timestamp4 > 1.5
+
+        u135 = false
+    end
+
+    local function v142()
+        while u140 do
+            for _, player in ipairs(Players7:GetPlayers()) do
+                if not u140 then
+                    break
+                end
+
+                if player ~= v136 and (player.Character and player.Character:FindFirstChild("Humanoid")) and player.Character.Humanoid.Health > 0 then
+                    u141(player)
+                end
+            end
+
+            task.wait(1)
+        end
+    end
+
+    u143 = nil
+
+    function u143()
+        u140 = false
+
+        if u139 then
+            task.cancel(u139)
+            u139 = nil
+        end
+
+        u135 = false
+    end
+
+    local function v144(p61)
+        if u135 then
+            return
+        end
+        u143()
+        local v524 = v138()
+        local k2
+        for k, v in pairs(v524) do
+            if v == p61 then
+                k2 = Players7:FindFirstChild(k)
+
+                break
+            end
+        end
+        if k2 then
+            task.spawn(u141, k2)
+
+            return
+        end
+        warn("[FLING] No se encontró a nadie con el rol: " .. p61)
+    end
+
+    t1.Trolling:Section({
+		Title = "Modos Fling Automáticos por Rol"
+	})
+    t1.Trolling:Button({
+		Title = "Fling Murderer",
+		Callback = function()
+        v144("Murderer")
+    end
+	})
+    t1.Trolling:Button({
+		Title = "Fling Sheriff / Hero",
+		Callback = function()
+        v144("Sheriff")
+    end
+	})
+    t1.Trolling:Toggle({
+		Title = "Fling All",
+		Desc = "Lanza a todos en bucle",
+		Value = false,
+		Callback = function(p62)
+        if p62 then
+            task.spawn(v142)
+
+            return
+        end
+
+        u143()
+    end
+	})
+end
+t1.Trolling:Button({
+	Title = "Detener Fling",
+	Callback = function()
+    u143()
+end
+})
+t1.Trolling:Section({
+	Title = "¿Que es eso?"
+})
+t1.Trolling:Button({
+	Title = "¡NO TOCAR!",
+	Desc = "De verdad no lo hagas bro.",
+	Callback = function()
+    pcall(function()
+        local LocalPlayer = game:GetService("Players").LocalPlayer
+        local Character = LocalPlayer.Character
+        if not Character then
+            return
+        end
+        local Humanoid = Character:FindFirstChildWhichIsA("Humanoid")
+        local Backpack = LocalPlayer:FindFirstChildWhichIsA("Backpack")
+        if not Humanoid or not Backpack then
+            return
+        end
+        local v717 = Backpack:FindFirstChild("JesúsHub Meme") or Character:FindFirstChild("JesúsHub Meme")
+        if v717 then
+            v717:Destroy()
+        end
+        local Tool = Instance.new("Tool")
+        Tool.Name = "JesúsHub Paja"
+        Tool.ToolTip = "tuve que ponerlo viejo, es una sección trol que esperabas XD."
+        Tool.RequiresHandle = false
+        Tool.Parent = Backpack
+        local u719 = false
+        local u720
+        local function v721()
+            u719 = false
+
+            if u720 then
+                u720:Stop()
+                u720 = nil
+            end
+        end
+        Tool.Equipped:Connect(function()
+            u719 = true
+        end)
+        Tool.Unequipped:Connect(v721)
+        Humanoid.Died:Connect(v721)
+        task.spawn(function()
+            while Tool and (Tool.Parent and task.wait()) do
+                if u719 then
+                    local Character6 = LocalPlayer.Character
+                    local v744 = not not Character6 and Character6:FindFirstChild("UpperTorso") ~= nil
+
+                    if not u720 then
+                        local Animation = Instance.new("Animation")
+
+                        Animation.AnimationId = v744 and "rbxassetid://698251653" or "rbxassetid://72042024"
+                        u720 = Humanoid:LoadAnimation(Animation)
+                    end
+
+                    u720:Play()
+                    u720:AdjustSpeed(not v744 and 0.65 or 0.7)
+                    u720.TimePosition = 0.6
+                    task.wait(0.1)
+
+                    while true do
+                        local v746 = u720
+
+                        if v746 then
+                            v746 = u720.TimePosition < (v744 and 0.7 or 0.65) and u719
+                        end
+
+                        if not v746 then
+                            break
+                        end
+
+                        task.wait(0.1)
+                    end
+
+                    if u720 and not u719 then
+                        u720:Stop()
+                        u720 = nil
+                    end
+                end
+            end
+
+            u719 = false
+
+            if u720 then
+                u720:Stop()
+                u720 = nil
+            end
+        end)
+        v6:Notify({
+				Title = "Trolling",
+				Content = "No puedes hacer caso verdad XDDD.",
+				Duration = 1.5
+			})
+    end)
+end
+})
+t1.Others:Section({
+	Title = "Shaders"
+})
+local t24 = {}
+local t25 = {}
+local t26 = {}
+local u148 = false
+local u149 = false
+local t27 = {
+	Exposicion = 0.28,
+	Sombras = 5,
+	Neon = 0.45,
+	LunaPos = 85,
+	Desenfoque = 2,
+	SuavidadSombras = 0.1,
+	ColorSaturacion = 0.15,
+	PinkRosa = 0.8,
+	PinkMorado = 0.7,
+	PinkSaturacion = 0.4,
+	PinkNeon = 0.3
+}
+local u151 = t27
+local function v152(p63, p64)
+    local Lighting = game:GetService("Lighting")
+    local GetChildren = Lighting.GetChildren
+
+    for _, v in ipairs(GetChildren(Lighting)) do
+        if v:IsA("Atmosphere") then
+            if p63 then
+                if not v:GetAttribute("OrigGuardado_" .. p64) then
+                    v:SetAttribute("OrigDensity_" .. p64, v.Density)
+                    v:SetAttribute("OrigCapacity_" .. p64, v.Capacity)
+                    v:SetAttribute("OrigGuardado_" .. p64, true)
+                end
+
+                v.Density = 0
+                v.Capacity = 0
+            elseif v:GetAttribute("OrigGuardado_" .. p64) then
+                v.Density = v:GetAttribute("OrigDensity_" .. p64)
+                v.Capacity = v:GetAttribute("OrigCapacity_" .. p64)
+                v:SetAttribute("OrigGuardado_" .. p64, nil)
+            end
+        end
+    end
+
+    local function v542(p65)
+        if not p65 then
+            return
+        end
+
+        local GetChildren2 = p65.GetChildren
+
+        for _, v in ipairs(GetChildren2(p65)) do
+            if v:IsA("Clouds") then
+                if p63 then
+                    if not v:GetAttribute("OrigGuardado_" .. p64) then
+                        v:SetAttribute("OrigEnabled_" .. p64, v.Enabled)
+                        v:SetAttribute("OrigGuardado_" .. p64, true)
+                    end
+
+                    v.Enabled = false
+                elseif v:GetAttribute("OrigGuardado_" .. p64) then
+                    v.Enabled = v:GetAttribute("OrigEnabled_" .. p64)
+                    v:SetAttribute("OrigGuardado_" .. p64, nil)
+                end
+            end
+        end
+    end
+
+    v542(workspace)
+    v542(workspace:FindFirstChildOfClass("Terrain"))
+end
+local function v153()
+    if not u149 then
+        return
+    end
+
+    local Lighting = game:GetService("Lighting")
+    local PinkRosa = u151.PinkRosa
+    local PinkMorado = u151.PinkMorado
+    local v532 = math.clamp(math.floor(255 - 100 * PinkMorado), 0, 255)
+    local v533 = math.clamp(math.floor(255 - 155 * PinkRosa - 200 * PinkMorado), 0, 255)
+
+    for _, v in ipairs(t26) do
+        if v:IsA("ColorCorrectionEffect") then
+            v.TintColor = Color3.fromRGB(v532, v533, 255)
+            v.Saturation = u151.PinkSaturacion
+            v.Contrast = 0.05 + 0.1 * PinkMorado + 0.05 * PinkRosa
+        elseif v:IsA("BloomEffect") then
+            v.Intensity = u151.PinkNeon
+        end
+    end
+
+    Lighting.ColorShift_Top = Color3.fromRGB(math.floor(255 - 50 * PinkMorado), math.floor(50 + 50 * (1 - PinkRosa)), (math.floor(150 + 105 * PinkMorado)))
+    Lighting.ColorShift_Bottom = Color3.fromRGB(math.floor(30 + 70 * PinkRosa), 0, (math.floor(50 + 80 * PinkMorado)))
+    Lighting.OutdoorAmbient = Color3.fromRGB(math.floor(50 + 80 * PinkRosa), 0, (math.floor(80 + 80 * PinkMorado)))
+    Lighting.Ambient = Color3.fromRGB(math.floor(60 + 30 * PinkRosa), math.floor(20 * (1 - PinkMorado)), (math.floor(80 + 40 * PinkMorado)))
+    Lighting.ExposureCompensation = 0.1 - 0.25 * PinkMorado
+end
+t1.Others:Toggle({
+	Title = "Shaders Tokyowami",
+	Desc = "Aplica Shaders originales.",
+	Callback = function(p66)
+    local Lighting = game:GetService("Lighting")
+    if p66 then
+        if not Lighting:GetAttribute("OrigSaved") then
+            Lighting:SetAttribute("OrigBright", Lighting.Brightness)
+            Lighting:SetAttribute("OrigCSB", Lighting.ColorShift_Bottom)
+            Lighting:SetAttribute("OrigCST", Lighting.ColorShift_Top)
+            Lighting:SetAttribute("OrigOA", Lighting.OutdoorAmbient)
+            Lighting:SetAttribute("OrigTime", Lighting.ClockTime)
+            Lighting:SetAttribute("OrigFogC", Lighting.FogColor)
+            Lighting:SetAttribute("OrigFogE", Lighting.FogEnd)
+            Lighting:SetAttribute("OrigFogS", Lighting.FogStart)
+            Lighting:SetAttribute("OrigExp", Lighting.ExposureCompensation)
+            Lighting:SetAttribute("OrigShadow", Lighting.ShadowSoftness)
+            Lighting:SetAttribute("OrigAmbient", Lighting.Ambient)
+            Lighting:SetAttribute("OrigSaved", true)
+        end
+        for _, v in ipairs(t24) do
+            local v549 = v
+
+            pcall(function()
+                v549:Destroy()
+            end)
+        end
+        table.clear(t24)
+        local BloomEffect = Instance.new("BloomEffect")
+        BloomEffect.Intensity = 0.1
+        BloomEffect.Threshold = 0
+        BloomEffect.Size = 100
+        BloomEffect.Parent = Lighting
+        table.insert(t24, BloomEffect)
+        local Sky = Instance.new("Sky")
+        Sky.Name = "Tropic"
+        Sky.SkyboxUp = "http://www.roblox.com/asset/?id=169210149"
+        Sky.SkyboxLf = "http://www.roblox.com/asset/?id=169210133"
+        Sky.SkyboxBk = "http://www.roblox.com/asset/?id=169210090"
+        Sky.SkyboxFt = "http://www.roblox.com/asset/?id=169210121"
+        Sky.StarCount = 100
+        Sky.SkyboxDn = "http://www.roblox.com/asset/?id=169210108"
+        Sky.SkyboxRt = "http://www.roblox.com/asset/?id=169210143"
+        Sky.Parent = Lighting
+        table.insert(t24, Sky)
+        local Sky2 = Instance.new("Sky")
+        Sky2.SkyboxUp = "http://www.roblox.com/asset/?id=196263782"
+        Sky2.SkyboxLf = "http://www.roblox.com/asset/?id=196263721"
+        Sky2.SkyboxBk = "http://www.roblox.com/asset/?id=196263721"
+        Sky2.SkyboxFt = "http://www.roblox.com/asset/?id=196263721"
+        Sky2.CelestialBodiesShown = false
+        Sky2.SkyboxDn = "http://www.roblox.com/asset/?id=196263643"
+        Sky2.SkyboxRt = "http://www.roblox.com/asset/?id=196263721"
+        Sky2.Parent = Lighting
+        table.insert(t24, Sky2)
+        local BlurEffect = Instance.new("BlurEffect")
+        BlurEffect.Size = 2
+        BlurEffect.Parent = Lighting
+        table.insert(t24, BlurEffect)
+        local ColorCorrectionEffect = Instance.new("ColorCorrectionEffect")
+        ColorCorrectionEffect.Name = "Inari taisha"
+        ColorCorrectionEffect.Saturation = 0.05
+        ColorCorrectionEffect.TintColor = Color3.fromRGB(255, 224, 219)
+        ColorCorrectionEffect.Parent = Lighting
+        table.insert(t24, ColorCorrectionEffect)
+        local SunRaysEffect = Instance.new("SunRaysEffect")
+        SunRaysEffect.Intensity = 0.05
+        SunRaysEffect.Parent = Lighting
+        table.insert(t24, SunRaysEffect)
+        local Sky3 = Instance.new("Sky")
+        Sky3.Name = "Sunset"
+        Sky3.SkyboxUp = "rbxassetid://323493360"
+        Sky3.SkyboxLf = "rbxassetid://323494252"
+        Sky3.SkyboxBk = "rbxassetid://323494035"
+        Sky3.SkyboxFt = "rbxassetid://323494130"
+        Sky3.SkyboxDn = "rbxassetid://323494368"
+        Sky3.SunAngularSize = 14
+        Sky3.SkyboxRt = "rbxassetid://323494067"
+        Sky3.Parent = Lighting
+        table.insert(t24, Sky3)
+        Lighting.Brightness = 2.14
+        Lighting.ColorShift_Bottom = Color3.fromRGB(11, 0, 20)
+        Lighting.ColorShift_Top = Color3.fromRGB(240, 127, 14)
+        Lighting.OutdoorAmbient = Color3.fromRGB(34, 0, 49)
+        Lighting.ClockTime = 6.7
+        Lighting.FogColor = Color3.fromRGB(94, 76, 106)
+        Lighting.FogEnd = 1000
+        Lighting.ExposureCompensation = 0.24
+        Lighting.ShadowSoftness = 0
+        Lighting.Ambient = Color3.fromRGB(59, 33, 27)
+        local s3 = "Tokyowami: ON"
+        pcall(function()
+            v6:Notify({
+					Title = "Shaders",
+					Content = s3,
+					Duration = 2
+				})
+        end)
+
+        return
+    end
+    for _, v in ipairs(t24) do
+        local v560 = v
+
+        pcall(function()
+            v560:Destroy()
+        end)
+    end
+    table.clear(t24)
+    if Lighting:GetAttribute("OrigSaved") then
+        Lighting.Brightness = Lighting:GetAttribute("OrigBright")
+        Lighting.ColorShift_Bottom = Lighting:GetAttribute("OrigCSB")
+        Lighting.ColorShift_Top = Lighting:GetAttribute("OrigCST")
+        Lighting.OutdoorAmbient = Lighting:GetAttribute("OrigOA")
+        Lighting.ClockTime = Lighting:GetAttribute("OrigTime")
+        Lighting.FogColor = Lighting:GetAttribute("OrigFogC")
+        Lighting.FogEnd = Lighting:GetAttribute("OrigFogE")
+        Lighting.ExposureCompensation = Lighting:GetAttribute("OrigExp")
+        Lighting.ShadowSoftness = Lighting:GetAttribute("OrigShadow")
+        Lighting.Ambient = Lighting:GetAttribute("OrigAmbient")
+    end
+    local s4 = "Tokyowami: OFF"
+    pcall(function()
+        v6:Notify({
+				Title = "Shaders",
+				Content = s4,
+				Duration = 2
+			})
+    end)
+end
+})
+t1.Others:Toggle({
+	Title = "Modo Noche",
+	Desc = "Modo noche ajustable.",
+	Callback = function(p67)
+    local Lighting = game:GetService("Lighting")
+    local Terrain = workspace:FindFirstChildOfClass("Terrain")
+    u148 = p67
+    if p67 then
+        if not Lighting:GetAttribute("OrigSavedNight") then
+            Lighting:SetAttribute("OrigBright", Lighting.Brightness)
+            Lighting:SetAttribute("OrigCSB", Lighting.ColorShift_Bottom)
+            Lighting:SetAttribute("OrigCST", Lighting.ColorShift_Top)
+            Lighting:SetAttribute("OrigOA", Lighting.OutdoorAmbient)
+            Lighting:SetAttribute("OrigTime", Lighting.ClockTime)
+            Lighting:SetAttribute("OrigFogC", Lighting.FogColor)
+            Lighting:SetAttribute("OrigFogE", Lighting.FogEnd)
+            Lighting:SetAttribute("OrigExp", Lighting.ExposureCompensation)
+            Lighting:SetAttribute("OrigShadow", Lighting.ShadowSoftness)
+            Lighting:SetAttribute("OrigAmbient", Lighting.Ambient)
+            Lighting:SetAttribute("OrigSpec", Lighting.EnvironmentSpecularScale)
+            Lighting:SetAttribute("OrigDiff", Lighting.EnvironmentDiffuseScale)
+            Lighting:SetAttribute("OrigGlobalS", Lighting.GlobalShadows)
+            Lighting:SetAttribute("OrigGeo", Lighting.GeographicLatitude)
+            Lighting:SetAttribute("OrigSavedNight", true)
+        end
+        v152(true, "Night")
+        if Terrain and not Terrain:GetAttribute("OrigWaterSavedNight") then
+            Terrain:SetAttribute("OrigWaveSize", Terrain.WaterWaveSize)
+            Terrain:SetAttribute("OrigWaveSpeed", Terrain.WaterWaveSpeed)
+            Terrain:SetAttribute("OrigReflectance", Terrain.WaterReflectance)
+            Terrain:SetAttribute("OrigTransparency", Terrain.WaterTransparency)
+            Terrain:SetAttribute("OrigWaterColor", Terrain.WaterColor)
+            Terrain:SetAttribute("OrigWaterSavedNight", true)
+        end
+        for _, v in ipairs(t25) do
+            local v567 = v
+
+            pcall(function()
+                v567:Destroy()
+            end)
+        end
+        table.clear(t25)
+        local BlurEffect = Instance.new("BlurEffect")
+        BlurEffect.Size = u151.Desenfoque
+        BlurEffect.Parent = Lighting
+        table.insert(t25, BlurEffect)
+        local BloomEffect = Instance.new("BloomEffect")
+        BloomEffect.Intensity = u151.Neon
+        BloomEffect.Size = 40
+        BloomEffect.Threshold = 0.2
+        BloomEffect.Parent = Lighting
+        table.insert(t25, BloomEffect)
+        local ColorCorrectionEffect = Instance.new("ColorCorrectionEffect")
+        ColorCorrectionEffect.Brightness = 0.02
+        ColorCorrectionEffect.Contrast = 0.15
+        ColorCorrectionEffect.Saturation = u151.ColorSaturacion
+        ColorCorrectionEffect.TintColor = Color3.fromRGB(210, 225, 255)
+        ColorCorrectionEffect.Parent = Lighting
+        table.insert(t25, ColorCorrectionEffect)
+        local SunRaysEffect = Instance.new("SunRaysEffect")
+        SunRaysEffect.Intensity = 0.15
+        SunRaysEffect.Spread = 0.75
+        SunRaysEffect.Parent = Lighting
+        table.insert(t25, SunRaysEffect)
+        local Sky = Instance.new("Sky")
+        Sky.Name = "OnyxTokyowamiNight"
+        Sky.SkyboxUp = "http://www.roblox.com/asset/?id=169210149"
+        Sky.SkyboxLf = "http://www.roblox.com/asset/?id=169210133"
+        Sky.SkyboxBk = "http://www.roblox.com/asset/?id=169210090"
+        Sky.SkyboxFt = "http://www.roblox.com/asset/?id=169210121"
+        Sky.SkyboxDn = "http://www.roblox.com/asset/?id=169210108"
+        Sky.SkyboxRt = "http://www.roblox.com/asset/?id=169210143"
+        Sky.StarCount = 5000
+        Sky.MoonAngularSize = 18
+        Sky.Parent = Lighting
+        table.insert(t25, Sky)
+        Lighting.ClockTime = 0
+        Lighting.Brightness = 4
+        Lighting.EnvironmentSpecularScale = 1
+        Lighting.EnvironmentDiffuseScale = 1
+        Lighting.GlobalShadows = true
+        Lighting.GeographicLatitude = u151.LunaPos
+        Lighting.ShadowSoftness = u151.SuavidadSombras
+        Lighting.ExposureCompensation = u151.Exposicion
+        Lighting.OutdoorAmbient = Color3.fromRGB(50, 65, 95)
+        local Sombras = u151.Sombras
+        Lighting.Ambient = Color3.fromRGB(Sombras, Sombras + 3, Sombras + 10)
+        Lighting.ColorShift_Bottom = Color3.fromRGB(25, 40, 60)
+        Lighting.ColorShift_Top = Color3.fromRGB(160, 180, 240)
+        Lighting.FogColor = Color3.fromRGB(15, 20, 30)
+        Lighting.FogEnd = 2500
+        if Terrain then
+            Terrain.WaterWaveSize = 0.12
+            Terrain.WaterWaveSpeed = 8
+            Terrain.WaterReflectance = 1
+            Terrain.WaterTransparency = 0.85
+            Terrain.WaterColor = Color3.fromRGB(15, 25, 45)
+        end
+        local s5 = "Noche: ON (Cielo despejado)"
+        pcall(function()
+            v6:Notify({
+					Title = "Shaders",
+					Content = s5,
+					Duration = 2
+				})
+        end)
+
+        return
+    end
+    for v577, v578 in ipairs(t25) do
+
+        local v579 = v578
+
+        pcall(function()
+            v579:Destroy()
+        end)
+    end
+    table.clear(t25)
+    if Lighting:GetAttribute("OrigSavedNight") then
+        Lighting.Brightness = Lighting:GetAttribute("OrigBright")
+        Lighting.ColorShift_Bottom = Lighting:GetAttribute("OrigCSB")
+        Lighting.ColorShift_Top = Lighting:GetAttribute("OrigCST")
+        Lighting.OutdoorAmbient = Lighting:GetAttribute("OrigOA")
+        Lighting.ClockTime = Lighting:GetAttribute("OrigTime")
+        Lighting.FogColor = Lighting:GetAttribute("OrigFogC")
+        Lighting.FogEnd = Lighting:GetAttribute("OrigFogE")
+        Lighting.ExposureCompensation = Lighting:GetAttribute("OrigExp")
+        Lighting.ShadowSoftness = Lighting:GetAttribute("OrigShadow")
+        Lighting.Ambient = Lighting:GetAttribute("OrigAmbient")
+        Lighting.GlobalShadows = Lighting:GetAttribute("OrigGlobalS")
+
+        if Lighting:GetAttribute("OrigGeo") then
+            Lighting.GeographicLatitude = Lighting:GetAttribute("OrigGeo")
+        end
+
+        if Lighting:GetAttribute("OrigSpec") then
+            Lighting.EnvironmentSpecularScale = Lighting:GetAttribute("OrigSpec")
+            Lighting.EnvironmentDiffuseScale = Lighting:GetAttribute("OrigDiff")
+        end
+    end
+    v152(false, "Night")
+    if Terrain and Terrain:GetAttribute("OrigWaterSavedNight") then
+        Terrain.WaterWaveSize = Terrain:GetAttribute("OrigWaveSize")
+        Terrain.WaterWaveSpeed = Terrain:GetAttribute("OrigWaveSpeed")
+        Terrain.WaterReflectance = Terrain:GetAttribute("OrigReflectance")
+        Terrain.WaterTransparency = Terrain:GetAttribute("OrigTransparency")
+        Terrain.WaterColor = Terrain:GetAttribute("OrigWaterColor")
+    end
+    local s6 = "Noche: OFF"
+    pcall(function()
+        v6:Notify({
+				Title = "Shaders",
+				Content = s6,
+				Duration = 2
+			})
+    end)
+end
+})
+t1.Others:Toggle({
+	Title = "Pink Hour",
+	Desc = "Estilo Synthwave. Cielo y ambiente ajustable con los sliders.",
+	Callback = function(p68)
+    local Lighting = game:GetService("Lighting")
+    u149 = p68
+    if p68 then
+        if not Lighting:GetAttribute("OrigSavedPink") then
+            Lighting:SetAttribute("OrigBrightP", Lighting.Brightness)
+            Lighting:SetAttribute("OrigCSBP", Lighting.ColorShift_Bottom)
+            Lighting:SetAttribute("OrigCSTP", Lighting.ColorShift_Top)
+            Lighting:SetAttribute("OrigOAP", Lighting.OutdoorAmbient)
+            Lighting:SetAttribute("OrigTimeP", Lighting.ClockTime)
+            Lighting:SetAttribute("OrigFogCP", Lighting.FogColor)
+            Lighting:SetAttribute("OrigFogEP", Lighting.FogEnd)
+            Lighting:SetAttribute("OrigAmbientP", Lighting.Ambient)
+            Lighting:SetAttribute("OrigExpP", Lighting.ExposureCompensation)
+            Lighting:SetAttribute("OrigShadowP", Lighting.ShadowSoftness)
+            Lighting:SetAttribute("OrigSavedPink", true)
+        end
+        v152(true, "Pink")
+        for _, v in ipairs(t26) do
+            local v585 = v
+
+            pcall(function()
+                v585:Destroy()
+            end)
+        end
+        table.clear(t26)
+        local ColorCorrectionEffect = Instance.new("ColorCorrectionEffect")
+        ColorCorrectionEffect.Parent = Lighting
+        table.insert(t26, ColorCorrectionEffect)
+        local BloomEffect = Instance.new("BloomEffect")
+        BloomEffect.Size = 25
+        BloomEffect.Threshold = 0.85
+        BloomEffect.Parent = Lighting
+        table.insert(t26, BloomEffect)
+        local BlurEffect = Instance.new("BlurEffect")
+        BlurEffect.Size = 2
+        BlurEffect.Parent = Lighting
+        table.insert(t26, BlurEffect)
+        local SunRaysEffect = Instance.new("SunRaysEffect")
+        SunRaysEffect.Intensity = 0.08
+        SunRaysEffect.Spread = 0.8
+        SunRaysEffect.Parent = Lighting
+        table.insert(t26, SunRaysEffect)
+        local Sky = Instance.new("Sky")
+        Sky.Name = "AstraPinkSky"
+        Sky.SkyboxUp = "rbxassetid://323493360"
+        Sky.SkyboxLf = "rbxassetid://323494252"
+        Sky.SkyboxBk = "rbxassetid://323494035"
+        Sky.SkyboxFt = "rbxassetid://323494130"
+        Sky.SkyboxDn = "rbxassetid://323494368"
+        Sky.SkyboxRt = "rbxassetid://323494067"
+        Sky.SunAngularSize = 14
+        Sky.StarCount = 3000
+        Sky.Parent = Lighting
+        table.insert(t26, Sky)
+        Lighting.Brightness = 2
+        Lighting.ClockTime = 6.7
+        Lighting.FogColor = Color3.fromRGB(120, 20, 150)
+        Lighting.FogEnd = 1200
+        Lighting.ShadowSoftness = 0.2
+        v153()
+        local s7 = "Pink Hour: ON"
+        pcall(function()
+            v6:Notify({
+					Title = "Shaders",
+					Content = s7,
+					Duration = 2
+				})
+        end)
+
+        return
+    end
+    for _, v in ipairs(t26) do
+        pcall(function()
+            v:Destroy()
+        end)
+    end
+    table.clear(t26)
+    if Lighting:GetAttribute("OrigSavedPink") then
+        Lighting.Brightness = Lighting:GetAttribute("OrigBrightP")
+        Lighting.ColorShift_Bottom = Lighting:GetAttribute("OrigCSBP")
+        Lighting.ColorShift_Top = Lighting:GetAttribute("OrigCSTP")
+        Lighting.OutdoorAmbient = Lighting:GetAttribute("OrigOAP")
+        Lighting.ClockTime = Lighting:GetAttribute("OrigTimeP")
+        Lighting.FogColor = Lighting:GetAttribute("OrigFogCP")
+        Lighting.FogEnd = Lighting:GetAttribute("OrigFogEP")
+        Lighting.Ambient = Lighting:GetAttribute("OrigAmbientP")
+        Lighting.ExposureCompensation = Lighting:GetAttribute("OrigExpP")
+        Lighting.ShadowSoftness = Lighting:GetAttribute("OrigShadowP")
+    end
+    v152(false, "Pink")
+    local s8 = "Pink Hour: OFF"
+    pcall(function()
+        v6:Notify({
+				Title = "Shaders",
+				Content = s8,
+				Duration = 2
+			})
+    end)
+end
+})
+t1.Others:Section({
+	Title = "Ajustes: Modo Noche"
+})
+local Others = t1.Others
+local t28 = {
+	Min = 0,
+	Max = 1,
+	Default = 0.28
+}
+Others:Slider({
+	Title = "Claridad del Mapa",
+	Desc = "Afecta solo al Modo Noche. Úsalo si está muy oscuro.",
+	Step = 0.05,
+	Value = t28,
+	Callback = function(p69)
+    u151.Exposicion = p69
+
+    if u148 then
+        game:GetService("Lighting").ExposureCompensation = p69
+    end
+end
+})
+local Others2 = t1.Others
+local Slider = Others2.Slider
+local t29 = {
+	Min = 0,
+	Max = 50,
+	Default = 5
+}
+Slider(Others2, {
+	Title = "Profundidad de Sombras",
+	Desc = "0 = Oscuridad total. 50 = Sombra suave y clara.",
+	Step = 5,
+	Value = t29,
+	Callback = function(p70)
+    u151.Sombras = p70
+
+    if u148 then
+        game:GetService("Lighting").Ambient = Color3.fromRGB(p70, p70 + 3, p70 + 10)
+    end
+end
+})
+local Others3 = t1.Others
+local t30 = {
+	Min = 0.1,
+	Max = 1,
+	Default = 0.45
+}
+Others3:Slider({
+	Title = "Resplandor",
+	Desc = "Ajusta qué tanto brillan las armas y las luces del mapa.",
+	Step = 0.05,
+	Value = t30,
+	Callback = function(p71)
+    u151.Neon = p71
+
+    if u148 then
+        for _, v in ipairs(t25) do
+            if v:IsA("BloomEffect") then
+                v.Intensity = p71
+            end
+        end
+    end
+end
+})
+local Others4 = t1.Others
+local t31 = {
+	Min = 0,
+	Max = 10,
+	Default = 2
+}
+Others4:Slider({
+	Title = "Fondo Borroso",
+	Desc = "0 = Sin borrosidad. Añade un efecto de cámara cinematográfica.",
+	Step = 0.5,
+	Value = t31,
+	Callback = function(p72)
+    u151.Desenfoque = p72
+
+    if u148 then
+        for _, v in ipairs(t25) do
+            if v:IsA("BlurEffect") then
+                v.Size = p72
+            end
+        end
+    end
+end
+})
+local Others5 = t1.Others
+local t32 = {
+	Min = 0,
+	Max = 360,
+	Default = 85
+}
+Others5:Slider({
+	Title = "Posición de la Luna",
+	Desc = "Mueve la luna en el cielo.",
+	Step = 5,
+	Value = t32,
+	Callback = function(p73)
+    u151.LunaPos = p73
+
+    if u148 then
+        game:GetService("Lighting").GeographicLatitude = p73
+    end
+end
+})
+t1.Others:Section({
+	Title = "Ajustes: Pink Hour"
+})
+local Others6 = t1.Others
+local Slider3 = Others6.Slider
+local t33 = {
+	Min = 0,
+	Max = 1,
+	Default = 0.7
+}
+Slider3(Others6, {
+	Title = "Intensidad del Morado",
+	Desc = "Añade oscuridad y tonos violetas al cielo y al mapa.",
+	Step = 0.05,
+	Value = t33,
+	Callback = function(p74)
+    u151.PinkMorado = p74
+    v153()
+end
+})
+local Others7 = t1.Others
+local t34 = {
+	Min = 0,
+	Max = 1,
+	Default = 0.8
+}
+Others7:Slider({
+	Title = "Intensidad del Rosa",
+	Desc = "Agrega tonos magentas y rosas a las luces.",
+	Step = 0.05,
+	Value = t34,
+	Callback = function(p75)
+    u151.PinkRosa = p75
+    v153()
+end
+})
+local Others8 = t1.Others
+local t35 = {
+	Min = 0,
+	Max = 1,
+	Default = 0.4
+}
+Others8:Slider({
+	Title = "Saturación de Color",
+	Desc = "0 = Grisáceo y apagado. 1 = Colores fluorescentes.",
+	Step = 0.05,
+	Value = t35,
+	Callback = function(p76)
+    u151.PinkSaturacion = p76
+    v153()
+end
+})
+local Others9 = t1.Others
+local Slider4 = Others9.Slider
+local t36 = {
+	Min = 0,
+	Max = 1,
+	Default = 0.3
+}
+Slider4(Others9, {
+	Title = "Resplandor",
+	Desc = "Haz que el cielo y los neones brillen mas.",
+	Step = 0.05,
+	Value = t36,
+	Callback = function(p77)
+    u151.PinkNeon = p77
+
+    if u149 then
+        for _, v in ipairs(t26) do
+            if v:IsA("BloomEffect") then
+                v.Intensity = p77
+            end
+        end
+    end
+end
+})
+t1.Others:Section({
+	Title = "Cambios de UI"
+})
+t1.Others:Dropdown({
+	Title = "Seleccionar Tema",
+	Desc = "Cambia el color de la interfaz.",
+	Values = {
+		"Dark",
+		"Midnight",
+		"Red",
+		"Pink",
+		"Amber",
+		"Rainbow",
+		"Emerald",
+		"Sky",
+		"Violet",
+		"Light"
+	},
+	Default = "Black",
+	Callback = function(p78)
+    v6:SetTheme(p78)
+end
+})
